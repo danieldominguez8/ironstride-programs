@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -346,6 +347,25 @@ class TheCheck(RepoTestCase):
         self.assertEqual(len(problems), 2, problems)
         self.assertTrue(any(p.startswith("programs/elsewhere.json: ") and "link" in p for p in problems), problems)
 
+    def test_a_linked_folder_is_a_problem(self):
+        self.write("testing/programs/tryout.json", lifting_program())
+        (self.repo / "programs/.gitkeep").unlink(missing_ok=True)
+        (self.repo / "programs").rmdir()
+        (self.repo / "programs").symlink_to(self.repo / "testing/programs", target_is_directory=True)
+        live, _, problems = build_catalog.build(self.repo)
+        self.assertTrue(any(p.startswith("programs: ") and "link" in p for p in problems), problems)
+        self.assertEqual(live["programs"], [])
+
+    def test_a_run_id_is_used_once_in_the_whole_plan(self):
+        plan = running_plan()
+        plan["weeks"][1]["runs"][0]["id"] = plan["weeks"][0]["runs"][0]["id"]
+        self.write("running-plans/plan.json", plan)
+        self.assert_one_problem_naming("running-plans/plan.json", "used twice")
+
+    def test_json_nested_too_deeply_is_a_problem_not_a_crash(self):
+        self.write("programs/deep.json", b"[" * 100000 + b"]" * 100000)
+        self.assert_one_problem_naming("programs/deep.json", "JSON")
+
     def test_every_problem_is_named(self):
         self.write("programs/a.json", b"nope")
         self.write("running-plans/b.json", b"nope")
@@ -360,6 +380,8 @@ class TheCommand(RepoTestCase):
         )
 
     def test_a_good_repo_writes_the_site(self):
+        previous_umask = os.umask(0o077)
+        self.addCleanup(os.umask, previous_umask)
         data = self.write("programs/strength.json", lifting_program())
         self.write("testing/running-plans/plan.json", running_plan())
         out = Path(self.temporary.name) / "site"

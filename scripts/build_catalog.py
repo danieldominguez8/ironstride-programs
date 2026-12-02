@@ -14,7 +14,7 @@ The check reads a file the way Ironstride's decoder does (ProgramTemplate.swift,
 field it needs, of the right type, and no field it does not know, at every level. It also checks what the app's
 library checks that this repo can know: the counts a week, the exercise ids (known-exercises.txt), names and
 ids. It is stricter than the app in harmless ways: a whole number must be written without a decimal point, a key
-may not be written twice, and no number may be beyond what a phone's whole numbers hold. Ranges (sets, rest, distances) are left to the app, which checks the whole
+may not be written twice, and no whole number may be beyond what a phone's whole numbers hold. Ranges (sets, rest, distances) are left to the app, which checks the whole
 file again when it downloads it; files made by its editor always pass.
 
 Standard library only.
@@ -23,6 +23,7 @@ Standard library only.
 import hashlib
 import json
 import math
+import os
 import re
 import shutil
 import sys
@@ -281,9 +282,13 @@ def read_json(data):
         value = json.loads(data.decode("utf-8"), object_pairs_hook=no_key_twice, parse_constant=refuse_constant)
     except (UnicodeDecodeError, ValueError) as error:  # ValueError covers JSONDecodeError and a number too long to read
         raise FileProblem(f"not JSON: {error}")
+    except RecursionError:
+        raise FileProblem("not JSON a phone reads: it is nested too deeply")
     try:
         # An escaped half of a character pair ("\ud800") reads in Python but not on a phone.
         json.dumps(value, ensure_ascii=False).encode("utf-8")
+    except RecursionError:
+        raise FileProblem("not JSON a phone reads: it is nested too deeply")
     except UnicodeEncodeError:
         raise FileProblem("not JSON: it holds a broken character")
     return value
@@ -341,7 +346,11 @@ def read_repo(repo_root):
     exercises_file = repo_root / "known-exercises.txt"
     if not exercises_file.is_file():
         return catalog([]), catalog([]), ["known-exercises.txt: missing; it lists the exercises Ironstride knows"], {}
-    known_exercises = {line.strip() for line in exercises_file.read_text(encoding="utf-8").splitlines() if line.strip()}
+    try:
+        exercise_lines = exercises_file.read_text(encoding="utf-8-sig").splitlines()
+    except (OSError, UnicodeDecodeError) as error:
+        return catalog([]), catalog([]), [f"known-exercises.txt: could not be read: {error}"], {}
+    known_exercises = {line.strip() for line in exercise_lines if line.strip()}
     live, testing, problems, file_bytes = [], [], [], {}
     testing_root = repo_root / "testing"
     if testing_root.is_dir():
@@ -350,6 +359,9 @@ def read_repo(repo_root):
                 problems.append(f"testing/{path.name}: try-outs go in testing/programs/ or testing/running-plans/")
     for folder in PROGRAM_FOLDERS:
         directory = repo_root / folder
+        if directory.is_symlink() or (folder.startswith("testing/") and testing_root.is_symlink()):
+            problems.append(f"{folder}: a link is not a folder of programs; keep the real folder")
+            continue
         if not directory.is_dir():
             problems.append(f"{folder}: missing; keep the folder (with its .gitkeep) even when it holds no program")
             continue
@@ -387,9 +399,13 @@ def write_site(out, live, testing, file_bytes):
     out.parent.mkdir(parents=True, exist_ok=True)
     staging = Path(tempfile.mkdtemp(prefix=".site-", dir=out.parent))
     try:
-        # mkdtemp makes a folder only its owner can read; Pages needs the site readable by all.
-        staging.chmod(0o755)
+        # mkdtemp makes a folder only its owner can read; Pages needs the whole site readable by all, whatever
+        # the umask (set below, once everything is written).
         write_files(staging, live, testing, file_bytes)
+        for folder, _, files in os.walk(staging):
+            os.chmod(folder, 0o755)
+            for name in files:
+                os.chmod(os.path.join(folder, name), 0o644)
         staging.rename(out)
     except BaseException:
         shutil.rmtree(staging, ignore_errors=True)

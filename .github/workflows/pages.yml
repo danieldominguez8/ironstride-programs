@@ -38,7 +38,7 @@ jobs:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: check
     runs-on: ubuntu-latest
-    # One publish at a time. A push that arrives while two are waiting replaces the older waiting one.
+    # One publish at a time. A newer push replaces a run that is still waiting; it holds everything before it.
     concurrency:
       group: pages-publish
       cancel-in-progress: false
