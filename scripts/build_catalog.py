@@ -4,26 +4,34 @@
     python3 scripts/build_catalog.py <repo root> <out dir>
 
 Exit 0: writes <out>/catalog.json (live programs), <out>/testing/catalog.json (try-outs, seen only by
-TestFlight builds), each program file at its path, and <out>/CNAME. Exit 1: prints every problem as
-"<path>: <problem>" and writes nothing, so a broken file never reaches a phone.
+TestFlight builds) and each program file at its path. Every path in both catalogs is from the site's root.
+Exit 1: prints every problem as "<path>: <problem>" and writes nothing, so a broken file never reaches a phone.
+Exit 2: wrong arguments, or <out> already exists.
+
+The site's address (programs.dannydominguez.dev) is set in the repo's Pages settings, not by this script.
 
 The check reads a file the way Ironstride's decoder does (ProgramTemplate.swift, RunningPlan.swift): every
 field it needs, of the right type, and no field it does not know, at every level. It also checks what the app's
 library checks that this repo can know: the counts a week, the exercise ids (known-exercises.txt), names and
-ids. Ironstride checks the whole file again when it downloads it.
+ids. It is stricter than the app in two harmless ways: a whole number must be written without a decimal point,
+and a key may not be written twice. Ranges (sets, rest, distances) are left to the app, which checks the whole
+file again when it downloads it; files made by its editor always pass.
 
 Standard library only.
 """
 
 import hashlib
 import json
+import math
 import re
 import shutil
 import sys
+import tempfile
 from pathlib import Path
 
 FORMAT_VERSION = 1
-DOMAIN = "programs.dannydominguez.dev"
+# Swift's Int on a phone.
+LARGEST_INT = 2**63 - 1
 
 LIFTING_FOLDERS = ("programs", "testing/programs")
 RUNNING_FOLDERS = ("running-plans", "testing/running-plans")
@@ -49,11 +57,13 @@ class FileProblem(Exception):
 
 
 def is_int(value):
-    return isinstance(value, int) and not isinstance(value, bool)
+    return isinstance(value, int) and not isinstance(value, bool) and -LARGEST_INT - 1 <= value <= LARGEST_INT
 
 
 def is_number(value):
-    return isinstance(value, (int, float)) and not isinstance(value, bool)
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return False
+    return math.isfinite(value) if isinstance(value, float) else abs(value) <= LARGEST_INT
 
 
 def is_string(value):
@@ -131,6 +141,7 @@ def check_lifting(program, known_exercises):
     phases = list_of(program, where, "phases")
     if not phases:
         raise FileProblem("the program has no phase")
+    all_days = []
     for phase_number, phase in enumerate(phases, start=1):
         where = f"phase {phase_number}"
         fields(phase, where, ["name", "weekCount", "days"], ["note"], checks={
@@ -153,7 +164,9 @@ def check_lifting(program, known_exercises):
                 raise FileProblem(f"{where} has no exercise")
             for exercise_number, exercise in enumerate(exercises, start=1):
                 check_exercise(exercise, f"{where}, exercise {exercise_number}", known_exercises)
-        well_formed_ids([day["id"] for day in days], f"phase {phase_number}", "day")
+        all_days += days
+    # A planned session names its day by its id, across the whole program.
+    well_formed_ids([day["id"] for day in all_days], "the program", "day")
     return {
         "kind": "lift",
         "daysPerWeek": days_per_week,
@@ -266,9 +279,15 @@ def read_json(data):
         raise FileProblem(f"{name} is not JSON")
 
     try:
-        return json.loads(data.decode("utf-8"), object_pairs_hook=no_key_twice, parse_constant=refuse_constant)
+        value = json.loads(data.decode("utf-8"), object_pairs_hook=no_key_twice, parse_constant=refuse_constant)
     except (UnicodeDecodeError, json.JSONDecodeError) as error:
         raise FileProblem(f"not JSON: {error}")
+    try:
+        # An escaped half of a character pair ("\ud800") reads in Python but not on a phone.
+        json.dumps(value, ensure_ascii=False).encode("utf-8")
+    except UnicodeEncodeError:
+        raise FileProblem("not JSON: it holds a broken character")
+    return value
 
 
 def check_file(path, folder, data, known_exercises):
@@ -313,11 +332,18 @@ def catalog(entries):
 
 def build(repo_root):
     """(live catalog, testing catalog, problems) for the repo at repo_root."""
+    live, testing, problems, _ = read_repo(repo_root)
+    return live, testing, problems
+
+
+def read_repo(repo_root):
+    """(live catalog, testing catalog, problems, bytes of each file by its path)."""
     repo_root = Path(repo_root)
-    known_exercises = {
-        line.strip() for line in (repo_root / "known-exercises.txt").read_text().splitlines() if line.strip()
-    }
-    live, testing, problems = [], [], []
+    exercises_file = repo_root / "known-exercises.txt"
+    if not exercises_file.is_file():
+        return catalog([]), catalog([]), ["known-exercises.txt: missing; it lists the exercises Ironstride knows"], {}
+    known_exercises = {line.strip() for line in exercises_file.read_text().splitlines() if line.strip()}
+    live, testing, problems, file_bytes = [], [], [], {}
     testing_root = repo_root / "testing"
     if testing_root.is_dir():
         for path in sorted(testing_root.iterdir()):
@@ -326,6 +352,7 @@ def build(repo_root):
     for folder in PROGRAM_FOLDERS:
         directory = repo_root / folder
         if not directory.is_dir():
+            problems.append(f"{folder}: missing; keep the folder (with its .gitkeep) even when it holds no program")
             continue
         for path in sorted(directory.iterdir()):
             relative = f"{folder}/{path.name}"
@@ -337,25 +364,38 @@ def build(repo_root):
             if path.suffix != ".json":
                 problems.append(f"{relative}: only .json program files, .gitkeep and README.md may sit in {folder}/")
                 continue
+            data = path.read_bytes()
             try:
-                entry = check_file(path, folder, path.read_bytes(), known_exercises)
+                entry = check_file(path, folder, data, known_exercises)
             except FileProblem as problem:
                 problems.append(f"{relative}: {problem}")
                 continue
+            file_bytes[relative] = data
             (testing if folder.startswith("testing/") else live).append(entry)
-    return catalog(live), catalog(testing), problems
+    return catalog(live), catalog(testing), problems, file_bytes
 
 
-def write_site(repo_root, out, live, testing):
-    out.mkdir(parents=True)
+def write_site(out, live, testing, file_bytes):
+    """Writes the site beside <out> and moves it into place whole, so a failure leaves no half-written site.
+    The files are the bytes that were checked and hashed, not read again."""
+    out.parent.mkdir(parents=True, exist_ok=True)
+    staging = Path(tempfile.mkdtemp(prefix=".site-", dir=out.parent))
+    try:
+        write_files(staging, live, testing, file_bytes)
+        staging.rename(out)
+    except BaseException:
+        shutil.rmtree(staging, ignore_errors=True)
+        raise
+
+
+def write_files(staging, live, testing, file_bytes):
     for entry in live["programs"] + testing["programs"]:
-        destination = out / entry["path"]
+        destination = staging / entry["path"]
         destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(repo_root / entry["path"], destination)
-    (out / "testing").mkdir(exist_ok=True)
-    (out / "catalog.json").write_text(json.dumps(live, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    (out / "testing" / "catalog.json").write_text(json.dumps(testing, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    (out / "CNAME").write_text(DOMAIN + "\n")
+        destination.write_bytes(file_bytes[entry["path"]])
+    (staging / "testing").mkdir(exist_ok=True)
+    (staging / "catalog.json").write_text(json.dumps(live, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (staging / "testing" / "catalog.json").write_text(json.dumps(testing, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def main(arguments):
@@ -363,7 +403,7 @@ def main(arguments):
         print("usage: build_catalog.py <repo root> <out dir>", file=sys.stderr)
         return 2
     repo_root, out = Path(arguments[0]), Path(arguments[1])
-    live, testing, problems = build(repo_root)
+    live, testing, problems, file_bytes = read_repo(repo_root)
     if problems:
         print("Nothing was published. Fix these and push again:")
         for problem in problems:
@@ -372,7 +412,7 @@ def main(arguments):
     if out.exists():
         print(f"{out} already exists; give an empty place to write the site", file=sys.stderr)
         return 2
-    write_site(repo_root, out, live, testing)
+    write_site(out, live, testing, file_bytes)
     print(f"{len(live['programs'])} programs live, {len(testing['programs'])} to try out")
     return 0
 

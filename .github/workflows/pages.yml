@@ -1,6 +1,6 @@
 # Checks every program file on a pull request. On main, checks again and publishes the site to GitHub Pages
 # at programs.dannydominguez.dev. A failed check publishes nothing: the last good site stays live, and GitHub
-# emails the owner.
+# emails the owner. Only main is ever published, also when the workflow is started by hand.
 name: Check and publish
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pages-${{ github.ref }}
+  group: check-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -29,15 +29,19 @@ jobs:
       - name: Check every program file and build the site
         run: python3 scripts/build_catalog.py . _site
       - name: Keep the site for publishing
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   publish:
-    if: github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: check
     runs-on: ubuntu-latest
+    # One publish at a time, in the order they were pushed.
+    concurrency:
+      group: pages-publish
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write

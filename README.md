@@ -47,11 +47,20 @@ The check reads a file the way Ironstride does: every field it needs, nothing it
 number of days or runs a week, and only exercises listed in `known-exercises.txt`. Update that list only once an
 Ironstride that has the new exercises is live on the App Store, or older phones cannot use the program.
 
-Only `.json` files, `.gitkeep` and `README.md` may sit in the program folders.
+Only `.json` files, `.gitkeep` and `README.md` may sit in the program folders. The check does not look at
+ranges (sets, rest, distances): Ironstride checks those when it downloads a file, and its editor never saves a
+program outside them, so upload files made by Share rather than written by hand.
 
 ## Run the check yourself
 
 ```
 python3 -m unittest discover -s tests -v
-python3 scripts/build_catalog.py . _site
+rm -rf _site && python3 scripts/build_catalog.py . _site
 ```
+
+## Where it is published
+
+GitHub Pages, from the **Check and publish** workflow on `main` only. The address
+`programs.dannydominguez.dev` is set in the repo's **Settings › Pages** (custom domain), with a DNS record
+`programs CNAME danieldominguez8.github.io` at the domain's DNS host. Paths in both catalogs are from the
+site's root (`testing/catalog.json` lists `testing/programs/…`).

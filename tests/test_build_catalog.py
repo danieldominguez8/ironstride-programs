@@ -1,6 +1,5 @@
 """Tests for scripts/build_catalog.py. Run: python3 -m unittest discover -s tests -v"""
 
-import copy
 import hashlib
 import json
 import shutil
@@ -269,6 +268,66 @@ class TheCheck(RepoTestCase):
         self.write("programs/more/strength.json", lifting_program())
         self.assertTrue(any(p.startswith("programs/more") for p in self.problems()), self.problems())
 
+    def test_a_number_a_phone_cannot_hold_is_a_problem(self):
+        program = lifting_program()
+        program["phases"][0]["days"][0]["exercises"][0]["sets"] = 2**63
+        self.write("programs/strength.json", program)
+        self.assert_one_problem_naming("programs/strength.json", "sets")
+        (self.repo / "programs/strength.json").unlink()
+
+        data = json.dumps(running_plan()).replace('"miles": 1.5', '"miles": 1e400', 1).encode()
+        self.assertIn(b"1e400", data)
+        self.write("running-plans/plan.json", data)
+        self.assert_one_problem_naming("running-plans/plan.json", "miles")
+
+    def test_a_broken_character_is_a_problem(self):
+        data = json.dumps(lifting_program()).replace('"name": "', '"name": "\\ud800', 1).encode()
+        self.write("programs/strength.json", data)
+        self.assert_one_problem_naming("programs/strength.json", "character")
+
+    def test_a_day_id_is_used_once_in_the_whole_program(self):
+        program = lifting_program()
+        program["phases"][1]["days"][0]["id"] = program["phases"][0]["days"][0]["id"]
+        self.write("programs/strength.json", program)
+        self.assert_one_problem_naming("programs/strength.json", "used twice")
+
+    def test_repeats_are_read_like_the_app_reads_them(self):
+        plan = running_plan()
+        run = plan["weeks"][0]["runs"][0]
+        run["steps"][1] = {
+            "kind": "repeats", "count": 6,
+            "run": {"effort": "hard", "meters": 400},
+            "recover": {"effort": "walk", "minutes": 2},
+        }
+        self.write("running-plans/plan.json", plan)
+        self.assertEqual(self.problems(), [])
+
+        for change, word in [
+            (lambda step: step["run"].update(minutes=2), "amount"),
+            (lambda step: step["recover"].update(pace=5), '"pace"'),
+            (lambda step: step.update(effort="easy"), "repeats"),
+            (lambda step: step.pop("recover"), "recover"),
+            (lambda step: step.update(count=2.5), "count"),
+        ]:
+            with self.subTest(word=word):
+                broken = json.loads(json.dumps(plan))
+                change(broken["weeks"][0]["runs"][0]["steps"][1])
+                self.write("running-plans/plan.json", broken)
+                self.assert_one_problem_naming("running-plans/plan.json", word)
+
+    def test_a_missing_folder_or_list_of_exercises_is_a_problem_not_an_empty_list(self):
+        (self.repo / "programs/.gitkeep").unlink(missing_ok=True)
+        (self.repo / "programs").rmdir()
+        self.write("programs", b"not a folder")
+        self.assertTrue(any(p.startswith("programs: ") for p in self.problems()), self.problems())
+
+        (self.repo / "known-exercises.txt").unlink()
+        self.assert_one_problem_naming("known-exercises.txt", "missing")
+
+    def test_a_file_at_the_top_of_testing_is_a_problem(self):
+        self.write("testing/strength.json", lifting_program())
+        self.assert_one_problem_naming("testing/strength.json", "testing/programs/")
+
     def test_every_problem_is_named(self):
         self.write("programs/a.json", b"nope")
         self.write("running-plans/b.json", b"nope")
@@ -294,7 +353,7 @@ class TheCommand(RepoTestCase):
         self.assertTrue((out / "testing/running-plans/plan.json").exists())
         self.assertEqual(json.loads((out / "catalog.json").read_text())["programs"][0]["id"], "strength")
         self.assertEqual(json.loads((out / "testing/catalog.json").read_text())["programs"][0]["id"], "plan")
-        self.assertEqual((out / "CNAME").read_text().strip(), "programs.dannydominguez.dev")
+        self.assertEqual(sorted(p.name for p in out.parent.iterdir()), ["repo", "site"], "a staging folder was left behind")
 
     def test_any_problem_writes_nothing(self):
         self.write("programs/strength.json", lifting_program())
