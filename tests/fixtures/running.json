@@ -1,0 +1,146 @@
+{
+  "id": "first-5k",
+  "name": "First 5K",
+  "summary": "Three runs a week for eight weeks, to 5 km without stopping.",
+  "startingPoint": "You can run for 15 minutes without stopping.",
+  "goal": "fiveK",
+  "level": "first",
+  "runsPerWeek": 3,
+  "weeks": [
+    {"phase": "Base", "runs": [
+      {"id": "week-1-easy-1", "type": "easy", "note": "Walk for a minute whenever you need to, then run again.", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 1.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-1-easy-2", "type": "easy", "note": "Walk for a minute whenever you need to, then run again.", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 1.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-1-long", "type": "long", "note": "Walk for a minute whenever you need to, then run again.", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]}
+    ]},
+    {"phase": "Base", "runs": [
+      {"id": "week-2-easy-1", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 1.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-2-easy-2", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-2-long", "type": "long", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]}
+    ]},
+    {"phase": "Base", "runs": [
+      {"id": "week-3-easy-1", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-3-easy-2", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-3-long", "type": "long", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]}
+    ]},
+    {"phase": "Build", "runs": [
+      {"id": "week-4-easy-1", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-4-easy-2", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-4-long", "type": "long", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]}
+    ]},
+    {"phase": "Build", "runs": [
+      {"id": "week-5-easy-1", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-5-easy-2", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-5-long", "type": "long", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 3},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]}
+    ]},
+    {"phase": "Build", "runs": [
+      {"id": "week-6-easy-1", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-6-easy-2", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-6-long", "type": "long", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 3},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]}
+    ]},
+    {"phase": "Build", "runs": [
+      {"id": "week-7-easy-1", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-7-easy-2", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 3},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-7-long", "type": "long", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 3.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]}
+    ]},
+    {"phase": "Race week", "runs": [
+      {"id": "week-8-easy-1", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 2},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-8-easy-2", "type": "easy", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 5},
+        {"kind": "run", "effort": "easy", "miles": 1.5},
+        {"kind": "coolDown", "effort": "walk", "minutes": 5}
+      ]},
+      {"id": "week-8-race", "type": "race", "note": "Start slower than feels right. Speed up only in the last third.", "steps": [
+        {"kind": "warmUp", "effort": "walk", "minutes": 10},
+        {"kind": "run", "effort": "race", "kilometers": 5}
+      ]}
+    ]}
+  ]
+}

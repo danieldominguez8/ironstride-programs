@@ -1,0 +1,142 @@
+{
+  "id": "full-body-3",
+  "name": "Full Body",
+  "summary": "Three days a week, the whole body each time.",
+  "daysPerWeek": 3,
+  "phases": [
+    {
+      "name": "Foundation",
+      "weekCount": 4,
+      "note": "Learn the movements and find weights you can lift with good form.",
+      "days": [
+        {
+          "id": "foundation-a",
+          "title": "Full Body A",
+          "exercises": [
+            {"exerciseID": "goblet-squat", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "dumbbell-bench-press", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "seated-cable-row", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "dumbbell-romanian-deadlift", "sets": 3, "repetitions": [10, 15], "restSeconds": 75},
+            {"exerciseID": "dumbbell-lateral-raise", "sets": 3, "repetitions": [12, 15], "restSeconds": 60},
+            {"exerciseID": "plank", "sets": 3, "holdSeconds": [30, 45], "restSeconds": 60}
+          ]
+        },
+        {
+          "id": "foundation-b",
+          "title": "Full Body B",
+          "exercises": [
+            {"exerciseID": "leg-press", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "lat-pulldown", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "seated-dumbbell-shoulder-press", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "lying-leg-curl", "sets": 3, "repetitions": [12, 15], "restSeconds": 60},
+            {"exerciseID": "hammer-curl", "sets": 3, "repetitions": [12, 15], "restSeconds": 60, "supersetGroup": "A"},
+            {"exerciseID": "cable-triceps-pushdown", "sets": 3, "repetitions": [12, 15], "restSeconds": 60, "supersetGroup": "A"},
+            {"exerciseID": "bird-dog", "sets": 3, "repetitions": [10, 15], "restSeconds": 45}
+          ]
+        },
+        {
+          "id": "foundation-c",
+          "title": "Full Body C",
+          "exercises": [
+            {"exerciseID": "dumbbell-lunge", "sets": 3, "repetitions": [10, 15], "restSeconds": 75},
+            {"exerciseID": "incline-dumbbell-bench-press", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "single-arm-dumbbell-row", "sets": 3, "repetitions": [10, 15], "restSeconds": 90},
+            {"exerciseID": "back-extension", "sets": 3, "repetitions": [12, 15], "restSeconds": 60},
+            {"exerciseID": "standing-calf-raise", "sets": 3, "repetitions": [12, 15], "restSeconds": 60},
+            {"exerciseID": "russian-twist", "sets": 3, "repetitions": [10, 15], "restSeconds": 45}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Build",
+      "weekCount": 4,
+      "note": "More work on the big lifts: add weight when every set reaches the top of its range.",
+      "days": [
+        {
+          "id": "build-a",
+          "title": "Full Body A",
+          "exercises": [
+            {"exerciseID": "barbell-back-squat", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "barbell-bench-press", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "barbell-bent-over-row", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "romanian-deadlift", "sets": 3, "repetitions": [8, 12], "restSeconds": 90},
+            {"exerciseID": "face-pull", "sets": 3, "repetitions": [10, 15], "restSeconds": 60},
+            {"exerciseID": "hollow-hold", "sets": 3, "holdSeconds": [40, 60], "restSeconds": 60}
+          ]
+        },
+        {
+          "id": "build-b",
+          "title": "Full Body B",
+          "exercises": [
+            {"exerciseID": "barbell-deadlift", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "overhead-press", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "lat-pulldown", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "dumbbell-lunge", "sets": 3, "repetitions": [8, 12], "restSeconds": 90},
+            {"exerciseID": "hammer-curl", "sets": 3, "repetitions": [10, 15], "restSeconds": 60, "supersetGroup": "A"},
+            {"exerciseID": "ez-bar-skull-crusher", "sets": 3, "repetitions": [10, 15], "restSeconds": 60, "supersetGroup": "A"},
+            {"exerciseID": "side-plank", "sets": 3, "holdSeconds": [40, 60], "restSeconds": 60}
+          ]
+        },
+        {
+          "id": "build-c",
+          "title": "Full Body C",
+          "exercises": [
+            {"exerciseID": "leg-press", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "incline-dumbbell-bench-press", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "seated-cable-row", "sets": 4, "repetitions": [8, 12], "restSeconds": 120},
+            {"exerciseID": "seated-dumbbell-shoulder-press", "sets": 3, "repetitions": [8, 12], "restSeconds": 90},
+            {"exerciseID": "lying-leg-curl", "sets": 3, "repetitions": [10, 15], "restSeconds": 60},
+            {"exerciseID": "seated-dumbbell-calf-raise", "sets": 3, "repetitions": [10, 15], "restSeconds": 60},
+            {"exerciseID": "cable-crunch", "sets": 3, "repetitions": [12, 20], "restSeconds": 45}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strength",
+      "weekCount": 4,
+      "note": "Heavier sets with longer rests on the big lifts.",
+      "days": [
+        {
+          "id": "strength-a",
+          "title": "Full Body A",
+          "exercises": [
+            {"exerciseID": "barbell-back-squat", "sets": 4, "repetitions": [5, 8], "restSeconds": 180},
+            {"exerciseID": "barbell-bench-press", "sets": 4, "repetitions": [5, 8], "restSeconds": 180},
+            {"exerciseID": "pull-up", "sets": 3, "repetitions": [5, 10], "restSeconds": 120},
+            {"exerciseID": "dumbbell-romanian-deadlift", "sets": 3, "repetitions": [8, 12], "restSeconds": 75},
+            {"exerciseID": "dumbbell-lateral-raise", "sets": 3, "repetitions": [8, 12], "restSeconds": 75},
+            {"exerciseID": "ab-wheel-rollout", "sets": 3, "repetitions": [10, 15], "restSeconds": 60}
+          ]
+        },
+        {
+          "id": "strength-b",
+          "title": "Full Body B",
+          "exercises": [
+            {"exerciseID": "barbell-deadlift", "sets": 4, "repetitions": [5, 8], "restSeconds": 180},
+            {"exerciseID": "overhead-press", "sets": 4, "repetitions": [5, 8], "restSeconds": 180},
+            {"exerciseID": "barbell-bent-over-row", "sets": 3, "repetitions": [6, 10], "restSeconds": 120},
+            {"exerciseID": "bulgarian-split-squat", "sets": 3, "repetitions": [8, 12], "restSeconds": 75},
+            {"exerciseID": "hammer-curl", "sets": 3, "repetitions": [8, 12], "restSeconds": 75, "supersetGroup": "A"},
+            {"exerciseID": "cable-triceps-pushdown", "sets": 3, "repetitions": [8, 12], "restSeconds": 75, "supersetGroup": "A"},
+            {"exerciseID": "pallof-press", "sets": 3, "repetitions": [10, 15], "restSeconds": 60}
+          ]
+        },
+        {
+          "id": "strength-c",
+          "title": "Full Body C",
+          "exercises": [
+            {"exerciseID": "leg-press", "sets": 4, "repetitions": [5, 8], "restSeconds": 180},
+            {"exerciseID": "incline-barbell-bench-press", "sets": 4, "repetitions": [5, 8], "restSeconds": 180},
+            {"exerciseID": "lat-pulldown", "sets": 3, "repetitions": [6, 10], "restSeconds": 120},
+            {"exerciseID": "barbell-hip-thrust", "sets": 3, "repetitions": [8, 12], "restSeconds": 75},
+            {"exerciseID": "face-pull", "sets": 3, "repetitions": [8, 12], "restSeconds": 75},
+            {"exerciseID": "dumbbell-standing-calf-raise", "sets": 3, "repetitions": [8, 12], "restSeconds": 75},
+            {"exerciseID": "hanging-knee-raise", "sets": 3, "repetitions": [10, 15], "restSeconds": 60}
+          ]
+        }
+      ]
+    }
+  ]
+}
