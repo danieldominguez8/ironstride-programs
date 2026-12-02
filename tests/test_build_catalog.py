@@ -328,6 +328,24 @@ class TheCheck(RepoTestCase):
         self.write("testing/strength.json", lifting_program())
         self.assert_one_problem_naming("testing/strength.json", "testing/programs/")
 
+    def test_a_number_too_long_to_read_or_weeks_too_many_to_count_is_a_problem(self):
+        data = json.dumps(lifting_program()).replace('"daysPerWeek": 3', '"daysPerWeek": ' + "9" * 5000, 1).encode()
+        self.write("programs/strength.json", data)
+        self.assert_one_problem_naming("programs/strength.json", "JSON")
+
+        program = lifting_program()
+        for phase in program["phases"]:
+            phase["weekCount"] = 2**63 - 1
+        self.write("programs/strength.json", program)
+        self.assert_one_problem_naming("programs/strength.json", "weeks")
+
+    def test_a_link_is_a_problem_not_a_crash(self):
+        (self.repo / "programs/elsewhere.json").symlink_to("/nowhere/at/all.json")
+        self.write("running-plans/broken.json", b"nope")
+        problems = self.problems()
+        self.assertEqual(len(problems), 2, problems)
+        self.assertTrue(any(p.startswith("programs/elsewhere.json: ") and "link" in p for p in problems), problems)
+
     def test_every_problem_is_named(self):
         self.write("programs/a.json", b"nope")
         self.write("running-plans/b.json", b"nope")
@@ -354,6 +372,17 @@ class TheCommand(RepoTestCase):
         self.assertEqual(json.loads((out / "catalog.json").read_text())["programs"][0]["id"], "strength")
         self.assertEqual(json.loads((out / "testing/catalog.json").read_text())["programs"][0]["id"], "plan")
         self.assertEqual(sorted(p.name for p in out.parent.iterdir()), ["repo", "site"], "a staging folder was left behind")
+        for folder in [out, out / "programs", out / "testing"]:
+            self.assertEqual(folder.stat().st_mode & 0o755, 0o755, f"{folder} cannot be read by everyone")
+        for file in [out / "catalog.json", out / "programs/strength.json"]:
+            self.assertEqual(file.stat().st_mode & 0o444, 0o444, f"{file} cannot be read by everyone")
+
+    def test_a_place_already_written_is_refused(self):
+        out = Path(self.temporary.name) / "site"
+        out.mkdir()
+        result = self.run_script(out)
+        self.assertEqual(result.returncode, 2)
+        self.assertEqual(list(out.iterdir()), [])
 
     def test_any_problem_writes_nothing(self):
         self.write("programs/strength.json", lifting_program())

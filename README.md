@@ -60,7 +60,8 @@ rm -rf _site && python3 scripts/build_catalog.py . _site
 
 ## Where it is published
 
-GitHub Pages, from the **Check and publish** workflow on `main` only. The address
+GitHub Pages (Settings › Pages › Source: GitHub Actions), from the **Check and publish** workflow on `main`
+only. The address
 `programs.dannydominguez.dev` is set in the repo's **Settings › Pages** (custom domain), with a DNS record
 `programs CNAME danieldominguez8.github.io` at the domain's DNS host. Paths in both catalogs are from the
 site's root (`testing/catalog.json` lists `testing/programs/…`).

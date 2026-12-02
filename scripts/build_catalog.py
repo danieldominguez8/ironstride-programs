@@ -13,8 +13,8 @@ The site's address (programs.dannydominguez.dev) is set in the repo's Pages sett
 The check reads a file the way Ironstride's decoder does (ProgramTemplate.swift, RunningPlan.swift): every
 field it needs, of the right type, and no field it does not know, at every level. It also checks what the app's
 library checks that this repo can know: the counts a week, the exercise ids (known-exercises.txt), names and
-ids. It is stricter than the app in two harmless ways: a whole number must be written without a decimal point,
-and a key may not be written twice. Ranges (sets, rest, distances) are left to the app, which checks the whole
+ids. It is stricter than the app in harmless ways: a whole number must be written without a decimal point, a key
+may not be written twice, and no number may be beyond what a phone's whole numbers hold. Ranges (sets, rest, distances) are left to the app, which checks the whole
 file again when it downloads it; files made by its editor always pass.
 
 Standard library only.
@@ -167,11 +167,10 @@ def check_lifting(program, known_exercises):
         all_days += days
     # A planned session names its day by its id, across the whole program.
     well_formed_ids([day["id"] for day in all_days], "the program", "day")
-    return {
-        "kind": "lift",
-        "daysPerWeek": days_per_week,
-        "weeks": sum(phase["weekCount"] for phase in phases),
-    }
+    weeks = sum(phase["weekCount"] for phase in phases)
+    if not is_int(weeks):
+        raise FileProblem("the phases' weeks add up to more than a phone can count")
+    return {"kind": "lift", "daysPerWeek": days_per_week, "weeks": weeks}
 
 
 def check_exercise(exercise, where, known_exercises):
@@ -266,7 +265,7 @@ def check_segment(segment, where):
 
 
 def read_json(data):
-    """JSON as Ironstride's decoder reads it: UTF-8, an object, no key twice, no NaN or Infinity."""
+    """JSON as Ironstride's decoder reads it: UTF-8, no key twice, no NaN or Infinity."""
     def no_key_twice(pairs):
         seen = {}
         for key, value in pairs:
@@ -280,7 +279,7 @@ def read_json(data):
 
     try:
         value = json.loads(data.decode("utf-8"), object_pairs_hook=no_key_twice, parse_constant=refuse_constant)
-    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+    except (UnicodeDecodeError, ValueError) as error:  # ValueError covers JSONDecodeError and a number too long to read
         raise FileProblem(f"not JSON: {error}")
     try:
         # An escaped half of a character pair ("\ud800") reads in Python but not on a phone.
@@ -342,7 +341,7 @@ def read_repo(repo_root):
     exercises_file = repo_root / "known-exercises.txt"
     if not exercises_file.is_file():
         return catalog([]), catalog([]), ["known-exercises.txt: missing; it lists the exercises Ironstride knows"], {}
-    known_exercises = {line.strip() for line in exercises_file.read_text().splitlines() if line.strip()}
+    known_exercises = {line.strip() for line in exercises_file.read_text(encoding="utf-8").splitlines() if line.strip()}
     live, testing, problems, file_bytes = [], [], [], {}
     testing_root = repo_root / "testing"
     if testing_root.is_dir():
@@ -364,7 +363,14 @@ def read_repo(repo_root):
             if path.suffix != ".json":
                 problems.append(f"{relative}: only .json program files, .gitkeep and README.md may sit in {folder}/")
                 continue
-            data = path.read_bytes()
+            if path.is_symlink():
+                problems.append(f"{relative}: a link is not a program file; upload the file itself")
+                continue
+            try:
+                data = path.read_bytes()
+            except OSError as error:
+                problems.append(f"{relative}: could not be read: {error.strerror}")
+                continue
             try:
                 entry = check_file(path, folder, data, known_exercises)
             except FileProblem as problem:
@@ -381,6 +387,8 @@ def write_site(out, live, testing, file_bytes):
     out.parent.mkdir(parents=True, exist_ok=True)
     staging = Path(tempfile.mkdtemp(prefix=".site-", dir=out.parent))
     try:
+        # mkdtemp makes a folder only its owner can read; Pages needs the site readable by all.
+        staging.chmod(0o755)
         write_files(staging, live, testing, file_bytes)
         staging.rename(out)
     except BaseException:
