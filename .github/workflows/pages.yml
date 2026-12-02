@@ -1,0 +1,53 @@
+# Checks every program file on a pull request. On main, checks again and publishes the site to GitHub Pages
+# at programs.dannydominguez.dev. A failed check publishes nothing: the last good site stays live, and GitHub
+# emails the owner. Only main is ever published, also when the workflow is started by hand.
+name: Check and publish
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the check
+        run: python3 -m unittest discover -s tests -v
+      - name: Check every program file and build the site
+        run: python3 scripts/build_catalog.py . _site
+      - name: Keep the site for publishing
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: check
+    runs-on: ubuntu-latest
+    # One publish at a time. A newer push replaces a run that is still waiting; it holds everything before it.
+    concurrency:
+      group: pages-publish
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
