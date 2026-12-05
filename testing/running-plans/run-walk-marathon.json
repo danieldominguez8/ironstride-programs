@@ -2127,7 +2127,7 @@
         {
           "id": "week-18-race",
           "type": "race",
-          "note": "Walk one minute after every half mile, from the start, as in training, and at every water stop. Eat something every 45 minutes.",
+          "note": "Walk one minute after every half mile, from the start, as in training, and at water stops. Eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -2135,9 +2135,33 @@
               "minutes": 10
             },
             {
+              "kind": "repeats",
+              "count": 30,
+              "run": {
+                "effort": "race",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "repeats",
+              "count": 22,
+              "run": {
+                "effort": "race",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
               "kind": "run",
               "effort": "race",
-              "kilometers": 42.195
+              "meters": 352
             }
           ]
         }

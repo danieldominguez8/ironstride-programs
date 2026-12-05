@@ -424,8 +424,8 @@
           ]
         },
         {
-          "id": "week-5-long",
-          "type": "long",
+          "id": "week-5-easy-3",
+          "type": "easy",
           "steps": [
             {
               "kind": "warmUp",
@@ -513,8 +513,8 @@
           ]
         },
         {
-          "id": "week-6-long",
-          "type": "long",
+          "id": "week-6-easy-3",
+          "type": "easy",
           "steps": [
             {
               "kind": "warmUp",
@@ -570,7 +570,7 @@
         {
           "id": "week-7-easy-2",
           "type": "easy",
-          "note": "After the run, four short fast strides of 100 m, walking back between them. Skip them if your legs are tired.",
+          "note": "After the run, four short fast strides of 100 m, walking for a minute between them. Skip them if your legs are tired.",
           "steps": [
             {
               "kind": "warmUp",
@@ -651,7 +651,7 @@
         {
           "id": "week-8-easy-2",
           "type": "easy",
-          "note": "After the run, four short fast strides of 100 m, walking back between them. Skip them if your legs are tired.",
+          "note": "After the run, four short fast strides of 100 m, walking for a minute between them. Skip them if your legs are tired.",
           "steps": [
             {
               "kind": "warmUp",

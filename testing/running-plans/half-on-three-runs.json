@@ -1,8 +1,8 @@
 {
   "id": "half-on-three-runs",
   "name": "Half Marathon on Three Runs",
-  "summary": "Three runs a week for twelve weeks, every one with a job: intervals, tempo and long, for a quicker half marathon.",
-  "startingPoint": "You have run a half marathon, run about 15 to 20 miles (25 to 30 km) a week, and can run 8 miles (13 km).",
+  "summary": "Three runs a week for twelve weeks: intervals, tempo and a long run, for a quicker half marathon.",
+  "startingPoint": "You have run a half marathon, run about 15 to 20 miles (24 to 32 km) a week, and can run 8 miles (13 km).",
   "goal": "halfMarathon",
   "level": "faster",
   "runsPerWeek": 3,

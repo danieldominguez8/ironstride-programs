@@ -7,7 +7,7 @@
     {
       "name": "Five threes",
       "weekCount": 6,
-      "note": "The first lift of each day is the heavy one: five sets of three, starting at about 85% of the most you could lift for five, so the first weeks feel easy. The second is lighter: three sets of ten. Add weight to a lift each time you make all its sets; if you miss them twice in a row, take 10% off and build back up.",
+      "note": "The first lift of each day is the heavy one: five sets of three, starting at about 85% of the most you could lift for five, so the first weeks feel easy. The second is lighter: three sets of ten. The last lifts are light enough to do 15 or more in each set. Add weight to a lift each time you make all its sets; if you miss them twice in a row, take 10% off and build back up.",
       "days": [
         {
           "id": "five-1",
@@ -38,8 +38,7 @@
                 15,
                 25
               ],
-              "restSeconds": 60,
-              "note": "Light enough to do 15 or more in each set."
+              "restSeconds": 60
             },
             {
               "exerciseID": "face-pull",
@@ -214,8 +213,7 @@
                 15,
                 25
               ],
-              "restSeconds": 60,
-              "note": "Light enough to do 15 or more in each set."
+              "restSeconds": 60
             },
             {
               "exerciseID": "face-pull",

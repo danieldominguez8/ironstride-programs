@@ -258,7 +258,7 @@
     {
       "name": "Build",
       "weekCount": 4,
-      "note": "Heavier on the heavy days. Keep the lighter days as they were.",
+      "note": "Heavier on the first two lifts of each heavy day. Keep the lighter days as they were.",
       "days": [
         {
           "id": "build-upper-heavy",

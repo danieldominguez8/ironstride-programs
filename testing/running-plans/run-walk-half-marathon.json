@@ -613,7 +613,7 @@
             },
             {
               "kind": "repeats",
-              "count": 12,
+              "count": 11,
               "run": {
                 "effort": "easy",
                 "miles": 0.5
@@ -791,7 +791,7 @@
             },
             {
               "kind": "repeats",
-              "count": 14,
+              "count": 12,
               "run": {
                 "effort": "easy",
                 "miles": 0.5
@@ -872,7 +872,6 @@
         {
           "id": "week-10-long",
           "type": "long",
-          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -881,7 +880,7 @@
             },
             {
               "kind": "repeats",
-              "count": 17,
+              "count": 14,
               "run": {
                 "effort": "easy",
                 "miles": 0.5
@@ -971,7 +970,7 @@
             },
             {
               "kind": "repeats",
-              "count": 20,
+              "count": 16,
               "run": {
                 "effort": "easy",
                 "miles": 0.5
@@ -1061,7 +1060,7 @@
             },
             {
               "kind": "repeats",
-              "count": 22,
+              "count": 18,
               "run": {
                 "effort": "easy",
                 "miles": 0.5
@@ -1150,7 +1149,7 @@
             },
             {
               "kind": "repeats",
-              "count": 14,
+              "count": 12,
               "run": {
                 "effort": "easy",
                 "miles": 0.5
@@ -1231,7 +1230,7 @@
         {
           "id": "week-14-race",
           "type": "race",
-          "note": "Walk one minute after every half mile, from the start, as in training, and at every water stop.",
+          "note": "Walk one minute after every half mile, from the start, as in training, and at water stops. Eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1239,9 +1238,21 @@
               "minutes": 10
             },
             {
+              "kind": "repeats",
+              "count": 26,
+              "run": {
+                "effort": "race",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
               "kind": "run",
               "effort": "race",
-              "kilometers": 21.1
+              "meters": 179
             }
           ]
         }

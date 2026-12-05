@@ -113,7 +113,7 @@
     {
       "name": "Add weight",
       "weekCount": 4,
-      "note": "Keep adding weight. If you miss your sets on a lift three sessions in a row, take 10% off it and build back up.",
+      "note": "Dips and chin-ups join the main lifts. Keep adding weight, and still take 10% off a lift you miss three sessions in a row.",
       "days": [
         {
           "id": "add-a",
