@@ -1,7 +1,7 @@
 {
   "id": "body-part-split",
   "name": "Body-Part Split",
-  "summary": "Five days a week, one part of the body a day: chest, back, legs, shoulders, arms.",
+  "summary": "Five days a week, one part of the body a day: chest, back, shoulders, legs, then arms and abs.",
   "daysPerWeek": 5,
   "phases": [
     {
@@ -103,6 +103,57 @@
           ]
         },
         {
+          "id": "volume-shoulders",
+          "title": "Shoulders",
+          "exercises": [
+            {
+              "exerciseID": "overhead-press",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 4,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "dumbbell-reverse-fly",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "face-pull",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "dumbbell-shrug",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
           "id": "volume-legs",
           "title": "Legs",
           "exercises": [
@@ -154,57 +205,6 @@
             {
               "exerciseID": "standing-calf-raise",
               "sets": 4,
-              "repetitions": [
-                10,
-                15
-              ],
-              "restSeconds": 60
-            }
-          ]
-        },
-        {
-          "id": "volume-shoulders",
-          "title": "Shoulders",
-          "exercises": [
-            {
-              "exerciseID": "overhead-press",
-              "sets": 4,
-              "repetitions": [
-                8,
-                12
-              ],
-              "restSeconds": 150
-            },
-            {
-              "exerciseID": "dumbbell-lateral-raise",
-              "sets": 4,
-              "repetitions": [
-                12,
-                15
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "dumbbell-reverse-fly",
-              "sets": 3,
-              "repetitions": [
-                12,
-                15
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "face-pull",
-              "sets": 3,
-              "repetitions": [
-                12,
-                15
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "dumbbell-shrug",
-              "sets": 3,
               "repetitions": [
                 10,
                 15
@@ -291,7 +291,7 @@
     {
       "name": "Heavier",
       "weekCount": 6,
-      "note": "Fewer reps and heavier weights on the first two lifts of each day.",
+      "note": "Fewer reps and heavier weights on the first lift of each day, and on the incline press, barbell row, Romanian deadlift and close-grip bench.",
       "days": [
         {
           "id": "heavier-chest",
@@ -343,8 +343,8 @@
               "exerciseID": "barbell-deadlift",
               "sets": 3,
               "repetitions": [
-                5,
-                8
+                4,
+                6
               ],
               "restSeconds": 180
             },
@@ -380,6 +380,57 @@
               "sets": 3,
               "repetitions": [
                 12,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "heavier-shoulders",
+          "title": "Shoulders",
+          "exercises": [
+            {
+              "exerciseID": "overhead-press",
+              "sets": 4,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 4,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "dumbbell-reverse-fly",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "face-pull",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "dumbbell-shrug",
+              "sets": 3,
+              "repetitions": [
+                10,
                 15
               ],
               "restSeconds": 60
@@ -438,57 +489,6 @@
             {
               "exerciseID": "standing-calf-raise",
               "sets": 4,
-              "repetitions": [
-                10,
-                15
-              ],
-              "restSeconds": 60
-            }
-          ]
-        },
-        {
-          "id": "heavier-shoulders",
-          "title": "Shoulders",
-          "exercises": [
-            {
-              "exerciseID": "overhead-press",
-              "sets": 4,
-              "repetitions": [
-                6,
-                10
-              ],
-              "restSeconds": 150
-            },
-            {
-              "exerciseID": "dumbbell-lateral-raise",
-              "sets": 4,
-              "repetitions": [
-                12,
-                15
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "dumbbell-reverse-fly",
-              "sets": 3,
-              "repetitions": [
-                12,
-                15
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "face-pull",
-              "sets": 3,
-              "repetitions": [
-                12,
-                15
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "dumbbell-shrug",
-              "sets": 3,
               "repetitions": [
                 10,
                 15

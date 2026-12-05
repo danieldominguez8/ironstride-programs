@@ -7,7 +7,7 @@
     {
       "name": "Start",
       "weekCount": 4,
-      "note": "Learn the movements and find weights you can lift with good form. Squeeze your glutes at the top of each rep. Keep a day between the two glute days.",
+      "note": "Learn the movements and find weights you can lift with good form. On the glute days, squeeze your glutes at the top of each rep, and keep a day between them. Best after a few months of regular lifting.",
       "days": [
         {
           "id": "start-glutes-a",
@@ -15,7 +15,7 @@
           "exercises": [
             {
               "exerciseID": "barbell-hip-thrust",
-              "sets": 4,
+              "sets": 3,
               "repetitions": [
                 10,
                 15
@@ -126,7 +126,7 @@
           "exercises": [
             {
               "exerciseID": "barbell-back-squat",
-              "sets": 4,
+              "sets": 3,
               "repetitions": [
                 10,
                 15
@@ -248,7 +248,7 @@
     {
       "name": "Build",
       "weekCount": 4,
-      "note": "Heavier on the first two lifts of each lower day. Add weight when every set reaches the top of its range.",
+      "note": "Heavier on the hip thrust, Romanian deadlift and squat, with a fourth set of the hip thrust and squat. Add weight when every set reaches the top of its range.",
       "days": [
         {
           "id": "build-glutes-a",
@@ -489,7 +489,7 @@
     {
       "name": "Strength",
       "weekCount": 4,
-      "note": "Heavier again on the hip thrust and squat, with longer rests.",
+      "note": "Heavier again on the hip thrust, Romanian deadlift and squat, with longer rests.",
       "days": [
         {
           "id": "strength-glutes-a",
@@ -502,7 +502,7 @@
                 6,
                 10
               ],
-              "restSeconds": 150
+              "restSeconds": 180
             },
             {
               "exerciseID": "romanian-deadlift",
@@ -511,7 +511,7 @@
                 6,
                 10
               ],
-              "restSeconds": 150
+              "restSeconds": 180
             },
             {
               "exerciseID": "bulgarian-split-squat",
@@ -613,7 +613,7 @@
                 6,
                 10
               ],
-              "restSeconds": 150
+              "restSeconds": 180
             },
             {
               "exerciseID": "leg-press",

@@ -70,7 +70,7 @@
         {
           "id": "week-1-recovery",
           "type": "recovery",
-          "note": "Slower than your other runs. Skip it if your legs are sore from the long run.",
+          "note": "Slower than your easy runs: a gentle jog with the same walks.",
           "steps": [
             {
               "kind": "warmUp",
@@ -81,7 +81,7 @@
               "kind": "repeats",
               "count": 5,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -99,7 +99,7 @@
         {
           "id": "week-1-long",
           "type": "long",
-          "note": "Run four minutes, walk one minute, from the very start, at a pace you could talk at. Take water, and food after the first hour.",
+          "note": "Walk one minute after every half mile, from the very start, at a pace you could talk at. The walks are what make the distance possible.",
           "steps": [
             {
               "kind": "warmUp",
@@ -107,9 +107,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 6
+              "kind": "repeats",
+              "count": 12,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -192,7 +199,7 @@
               "kind": "repeats",
               "count": 5,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -217,9 +224,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 7
+              "kind": "repeats",
+              "count": 14,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -302,7 +316,7 @@
               "kind": "repeats",
               "count": 6,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -320,6 +334,7 @@
         {
           "id": "week-3-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -327,9 +342,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 8
+              "kind": "repeats",
+              "count": 16,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -412,7 +434,7 @@
               "kind": "repeats",
               "count": 5,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -437,9 +459,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 6
+              "kind": "repeats",
+              "count": 12,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -522,7 +551,7 @@
               "kind": "repeats",
               "count": 6,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -540,7 +569,7 @@
         {
           "id": "week-5-long",
           "type": "long",
-          "note": "Run four minutes, walk one minute, from the very start, at a pace you could talk at. Take water, and food after the first hour.",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -548,9 +577,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 9
+              "kind": "repeats",
+              "count": 18,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -633,7 +669,7 @@
               "kind": "repeats",
               "count": 6,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -651,6 +687,7 @@
         {
           "id": "week-6-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -658,9 +695,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 10
+              "kind": "repeats",
+              "count": 20,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -743,7 +787,7 @@
               "kind": "repeats",
               "count": 7,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -761,6 +805,7 @@
         {
           "id": "week-7-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -768,9 +813,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 12
+              "kind": "repeats",
+              "count": 22,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -853,7 +905,7 @@
               "kind": "repeats",
               "count": 6,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -871,6 +923,7 @@
         {
           "id": "week-8-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -878,9 +931,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 8
+              "kind": "repeats",
+              "count": 16,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -963,7 +1023,7 @@
               "kind": "repeats",
               "count": 7,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -981,6 +1041,7 @@
         {
           "id": "week-9-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -988,9 +1049,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 13
+              "kind": "repeats",
+              "count": 24,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1073,7 +1141,7 @@
               "kind": "repeats",
               "count": 7,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1091,6 +1159,7 @@
         {
           "id": "week-10-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1098,9 +1167,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 14
+              "kind": "repeats",
+              "count": 26,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1183,7 +1259,7 @@
               "kind": "repeats",
               "count": 7,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1201,6 +1277,7 @@
         {
           "id": "week-11-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1208,9 +1285,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 16
+              "kind": "repeats",
+              "count": 28,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1293,7 +1377,7 @@
               "kind": "repeats",
               "count": 6,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1311,6 +1395,7 @@
         {
           "id": "week-12-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1318,9 +1403,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 10
+              "kind": "repeats",
+              "count": 20,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1403,7 +1495,7 @@
               "kind": "repeats",
               "count": 7,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1421,7 +1513,7 @@
         {
           "id": "week-13-long",
           "type": "long",
-          "note": "Run four minutes, walk one minute, from the very start, at a pace you could talk at. Take water, and food after the first hour.",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1429,9 +1521,28 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 17
+              "kind": "repeats",
+              "count": 30,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "repeats",
+              "count": 2,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1456,7 +1567,7 @@
             },
             {
               "kind": "repeats",
-              "count": 8,
+              "count": 7,
               "run": {
                 "effort": "easy",
                 "minutes": 4
@@ -1484,7 +1595,7 @@
             },
             {
               "kind": "repeats",
-              "count": 12,
+              "count": 9,
               "run": {
                 "effort": "easy",
                 "minutes": 4
@@ -1512,9 +1623,9 @@
             },
             {
               "kind": "repeats",
-              "count": 7,
+              "count": 6,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1532,6 +1643,7 @@
         {
           "id": "week-14-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1539,9 +1651,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 18
+              "kind": "repeats",
+              "count": 24,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1566,7 +1685,7 @@
             },
             {
               "kind": "repeats",
-              "count": 7,
+              "count": 8,
               "run": {
                 "effort": "easy",
                 "minutes": 4
@@ -1594,7 +1713,7 @@
             },
             {
               "kind": "repeats",
-              "count": 9,
+              "count": 12,
               "run": {
                 "effort": "easy",
                 "minutes": 4
@@ -1622,9 +1741,9 @@
             },
             {
               "kind": "repeats",
-              "count": 6,
+              "count": 7,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1642,6 +1761,7 @@
         {
           "id": "week-15-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1649,9 +1769,28 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 12
+              "kind": "repeats",
+              "count": 30,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "repeats",
+              "count": 6,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1663,7 +1802,7 @@
       ]
     },
     {
-      "phase": "Peak",
+      "phase": "Taper",
       "runs": [
         {
           "id": "week-16-easy-1",
@@ -1704,7 +1843,7 @@
             },
             {
               "kind": "repeats",
-              "count": 12,
+              "count": 10,
               "run": {
                 "effort": "easy",
                 "minutes": 4
@@ -1734,7 +1873,7 @@
               "kind": "repeats",
               "count": 7,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1752,6 +1891,7 @@
         {
           "id": "week-16-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1759,9 +1899,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 20
+              "kind": "repeats",
+              "count": 24,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1844,7 +1991,7 @@
               "kind": "repeats",
               "count": 6,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1862,6 +2009,7 @@
         {
           "id": "week-17-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -1869,9 +2017,16 @@
               "minutes": 5
             },
             {
-              "kind": "run",
-              "effort": "easy",
-              "miles": 12
+              "kind": "repeats",
+              "count": 16,
+              "run": {
+                "effort": "easy",
+                "miles": 0.5
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
             },
             {
               "kind": "coolDown",
@@ -1954,7 +2109,7 @@
               "kind": "repeats",
               "count": 4,
               "run": {
-                "effort": "easy",
+                "effort": "veryEasy",
                 "minutes": 4
               },
               "recover": {
@@ -1972,7 +2127,7 @@
         {
           "id": "week-18-race",
           "type": "race",
-          "note": "Run four minutes, walk one minute, from the start, as in training. Walk every water stop, and eat something every 45 minutes.",
+          "note": "Walk one minute after every half mile, from the start, as in training, and at every water stop. Eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",

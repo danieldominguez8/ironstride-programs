@@ -1,7 +1,7 @@
 {
   "id": "back-to-running",
   "name": "Back to Running",
-  "summary": "Three runs a week for eight weeks, from running and walking back to 40 minutes without stopping.",
+  "summary": "Three runs a week for eight weeks, from running and walking back to 35 minutes without stopping.",
   "startingPoint": "You ran before and stopped for a few months or more. You can walk briskly for 30 minutes.",
   "goal": "generalFitness",
   "level": "first",
@@ -13,7 +13,7 @@
         {
           "id": "week-1-easy-1",
           "type": "easy",
-          "note": "Run slowly enough that you could talk. Your fitness comes back faster than your legs do, so hold back even when it feels easy. If your shins, knees or feet ache, repeat the week before going on.",
+          "note": "Run slowly enough that you could talk. Your fitness comes back faster than your legs do, so hold back even when it feels easy. If a shin, knee or foot hurts, rest until it doesn't, then repeat the week before going on. Pain that lasts or gets worse is one for a doctor or physio.",
           "steps": [
             {
               "kind": "warmUp",
@@ -25,7 +25,7 @@
               "count": 6,
               "run": {
                 "effort": "easy",
-                "minutes": 3
+                "minutes": 2
               },
               "recover": {
                 "effort": "walk",
@@ -53,7 +53,7 @@
               "count": 6,
               "run": {
                 "effort": "easy",
-                "minutes": 3
+                "minutes": 2
               },
               "recover": {
                 "effort": "walk",
@@ -81,7 +81,7 @@
               "count": 6,
               "run": {
                 "effort": "easy",
-                "minutes": 3
+                "minutes": 2
               },
               "recover": {
                 "effort": "walk",
@@ -111,14 +111,14 @@
             },
             {
               "kind": "repeats",
-              "count": 5,
+              "count": 6,
               "run": {
                 "effort": "easy",
-                "minutes": 5
+                "minutes": 3
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -139,14 +139,14 @@
             },
             {
               "kind": "repeats",
-              "count": 5,
+              "count": 6,
               "run": {
                 "effort": "easy",
-                "minutes": 5
+                "minutes": 3
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -167,14 +167,14 @@
             },
             {
               "kind": "repeats",
-              "count": 5,
+              "count": 6,
               "run": {
                 "effort": "easy",
-                "minutes": 5
+                "minutes": 3
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -200,14 +200,14 @@
             },
             {
               "kind": "repeats",
-              "count": 3,
+              "count": 5,
               "run": {
                 "effort": "easy",
-                "minutes": 8
+                "minutes": 5
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -228,14 +228,14 @@
             },
             {
               "kind": "repeats",
-              "count": 3,
+              "count": 5,
               "run": {
                 "effort": "easy",
-                "minutes": 8
+                "minutes": 5
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -256,14 +256,14 @@
             },
             {
               "kind": "repeats",
-              "count": 3,
+              "count": 5,
               "run": {
                 "effort": "easy",
-                "minutes": 8
+                "minutes": 5
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -289,14 +289,14 @@
             },
             {
               "kind": "repeats",
-              "count": 2,
+              "count": 4,
               "run": {
                 "effort": "easy",
-                "minutes": 12
+                "minutes": 7
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -317,14 +317,14 @@
             },
             {
               "kind": "repeats",
-              "count": 2,
+              "count": 4,
               "run": {
                 "effort": "easy",
-                "minutes": 12
+                "minutes": 7
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "minutes": 2
               }
             },
             {
@@ -345,10 +345,188 @@
             },
             {
               "kind": "repeats",
+              "count": 4,
+              "run": {
+                "effort": "easy",
+                "minutes": 7
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 2
+              }
+            },
+            {
+              "kind": "coolDown",
+              "effort": "walk",
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "Fewer walks",
+      "runs": [
+        {
+          "id": "week-5-easy-1",
+          "type": "easy",
+          "steps": [
+            {
+              "kind": "warmUp",
+              "effort": "walk",
+              "minutes": 5
+            },
+            {
+              "kind": "repeats",
+              "count": 3,
+              "run": {
+                "effort": "easy",
+                "minutes": 10
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "coolDown",
+              "effort": "walk",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "week-5-easy-2",
+          "type": "easy",
+          "steps": [
+            {
+              "kind": "warmUp",
+              "effort": "walk",
+              "minutes": 5
+            },
+            {
+              "kind": "repeats",
+              "count": 3,
+              "run": {
+                "effort": "easy",
+                "minutes": 10
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "coolDown",
+              "effort": "walk",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "week-5-long",
+          "type": "long",
+          "steps": [
+            {
+              "kind": "warmUp",
+              "effort": "walk",
+              "minutes": 5
+            },
+            {
+              "kind": "repeats",
+              "count": 3,
+              "run": {
+                "effort": "easy",
+                "minutes": 10
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "coolDown",
+              "effort": "walk",
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "Fewer walks",
+      "runs": [
+        {
+          "id": "week-6-easy-1",
+          "type": "easy",
+          "steps": [
+            {
+              "kind": "warmUp",
+              "effort": "walk",
+              "minutes": 5
+            },
+            {
+              "kind": "repeats",
               "count": 2,
               "run": {
                 "effort": "easy",
-                "minutes": 12
+                "minutes": 15
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "coolDown",
+              "effort": "walk",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "week-6-easy-2",
+          "type": "easy",
+          "steps": [
+            {
+              "kind": "warmUp",
+              "effort": "walk",
+              "minutes": 5
+            },
+            {
+              "kind": "repeats",
+              "count": 2,
+              "run": {
+                "effort": "easy",
+                "minutes": 15
+              },
+              "recover": {
+                "effort": "walk",
+                "minutes": 1
+              }
+            },
+            {
+              "kind": "coolDown",
+              "effort": "walk",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "week-6-long",
+          "type": "long",
+          "steps": [
+            {
+              "kind": "warmUp",
+              "effort": "walk",
+              "minutes": 5
+            },
+            {
+              "kind": "repeats",
+              "count": 2,
+              "run": {
+                "effort": "easy",
+                "minutes": 15
               },
               "recover": {
                 "effort": "walk",
@@ -368,145 +546,9 @@
       "phase": "Steady running",
       "runs": [
         {
-          "id": "week-5-easy-1",
-          "type": "easy",
-          "note": "No walks now. Slow down rather than stop.",
-          "steps": [
-            {
-              "kind": "warmUp",
-              "effort": "walk",
-              "minutes": 5
-            },
-            {
-              "kind": "run",
-              "effort": "easy",
-              "minutes": 20
-            },
-            {
-              "kind": "coolDown",
-              "effort": "walk",
-              "minutes": 5
-            }
-          ]
-        },
-        {
-          "id": "week-5-easy-2",
-          "type": "easy",
-          "steps": [
-            {
-              "kind": "warmUp",
-              "effort": "walk",
-              "minutes": 5
-            },
-            {
-              "kind": "run",
-              "effort": "easy",
-              "minutes": 20
-            },
-            {
-              "kind": "coolDown",
-              "effort": "walk",
-              "minutes": 5
-            }
-          ]
-        },
-        {
-          "id": "week-5-long",
-          "type": "long",
-          "steps": [
-            {
-              "kind": "warmUp",
-              "effort": "walk",
-              "minutes": 5
-            },
-            {
-              "kind": "run",
-              "effort": "easy",
-              "minutes": 25
-            },
-            {
-              "kind": "coolDown",
-              "effort": "walk",
-              "minutes": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "phase": "Steady running",
-      "runs": [
-        {
-          "id": "week-6-easy-1",
-          "type": "easy",
-          "steps": [
-            {
-              "kind": "warmUp",
-              "effort": "walk",
-              "minutes": 5
-            },
-            {
-              "kind": "run",
-              "effort": "easy",
-              "minutes": 25
-            },
-            {
-              "kind": "coolDown",
-              "effort": "walk",
-              "minutes": 5
-            }
-          ]
-        },
-        {
-          "id": "week-6-easy-2",
-          "type": "easy",
-          "steps": [
-            {
-              "kind": "warmUp",
-              "effort": "walk",
-              "minutes": 5
-            },
-            {
-              "kind": "run",
-              "effort": "easy",
-              "minutes": 25
-            },
-            {
-              "kind": "coolDown",
-              "effort": "walk",
-              "minutes": 5
-            }
-          ]
-        },
-        {
-          "id": "week-6-long",
-          "type": "long",
-          "steps": [
-            {
-              "kind": "warmUp",
-              "effort": "walk",
-              "minutes": 5
-            },
-            {
-              "kind": "run",
-              "effort": "easy",
-              "minutes": 30
-            },
-            {
-              "kind": "coolDown",
-              "effort": "walk",
-              "minutes": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "phase": "Back in shape",
-      "runs": [
-        {
           "id": "week-7-easy-1",
           "type": "easy",
+          "note": "No walk breaks now. Slow down rather than stop.",
           "steps": [
             {
               "kind": "warmUp",
@@ -516,7 +558,7 @@
             {
               "kind": "run",
               "effort": "easy",
-              "minutes": 30
+              "minutes": 25
             },
             {
               "kind": "coolDown",
@@ -571,7 +613,7 @@
             {
               "kind": "run",
               "effort": "easy",
-              "minutes": 35
+              "minutes": 30
             },
             {
               "kind": "coolDown",
@@ -583,7 +625,7 @@
       ]
     },
     {
-      "phase": "Back in shape",
+      "phase": "Steady running",
       "runs": [
         {
           "id": "week-8-easy-1",
@@ -609,6 +651,7 @@
         {
           "id": "week-8-easy-2",
           "type": "easy",
+          "note": "After the run, four short fast strides of 100 m, walking back between them. Skip them if your legs are tired.",
           "steps": [
             {
               "kind": "warmUp",
@@ -651,7 +694,7 @@
             {
               "kind": "run",
               "effort": "easy",
-              "minutes": 40
+              "minutes": 35
             },
             {
               "kind": "coolDown",

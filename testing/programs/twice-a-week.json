@@ -145,7 +145,7 @@
     {
       "name": "Build",
       "weekCount": 4,
-      "note": "Heavier on the big lifts. Add weight when every set reaches the top of its range.",
+      "note": "Heavier on the squat, bench, row, press and pulldown, with longer rests. Add weight when every set reaches the top of its range.",
       "days": [
         {
           "id": "build-a",
@@ -283,7 +283,7 @@
     {
       "name": "Strength",
       "weekCount": 4,
-      "note": "Heavier again, with longer rests on the first three lifts.",
+      "note": "Heavier again on the squat, bench, row, press and pulldown, with longer rests between their sets.",
       "days": [
         {
           "id": "strength-a",

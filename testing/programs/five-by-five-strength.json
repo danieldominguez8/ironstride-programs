@@ -1,13 +1,13 @@
 {
   "id": "five-by-five-strength",
   "name": "5×5 Strength",
-  "summary": "Three days a week of five sets of five on the big barbell lifts, adding weight every session.",
+  "summary": "Three days a week of sets of five on the big barbell lifts, adding weight every session.",
   "daysPerWeek": 3,
   "phases": [
     {
       "name": "Learn the lifts",
       "weekCount": 4,
-      "note": "Start light, with weights you could lift for ten. Add 2.5 kg (5 lb) to a lift each time you make all its sets, 5 kg (10 lb) on the deadlift. Each week is A, B, A: squat every day, bench and row twice, press and deadlift once.",
+      "note": "Start light, with weights you could lift for ten. Add 2.5 kg (5 lb) to a lift each time you make all its sets, 5 kg (10 lb) on the deadlift. If you miss your sets on a lift three sessions in a row, take 10% off it and build back up. Each week is A, B, A: squat every day, bench and row twice, press and deadlift once.",
       "days": [
         {
           "id": "learn-a",
@@ -249,7 +249,7 @@
     {
       "name": "Heavier",
       "weekCount": 4,
-      "note": "Three sets of five now that the weights are heavy: rest as long as you need between sets. Still take 10% off a lift you miss three sessions in a row.",
+      "note": "Three sets of five on the squat, bench, row and press now that the weights are heavy, with longer rests. Still take 10% off a lift you miss three sessions in a row.",
       "days": [
         {
           "id": "heavier-a",
@@ -262,7 +262,7 @@
                 5,
                 5
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-bench-press",
@@ -271,7 +271,7 @@
                 5,
                 5
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-bent-over-row",
@@ -280,7 +280,7 @@
                 5,
                 5
               ],
-              "restSeconds": 150
+              "restSeconds": 210
             },
             {
               "exerciseID": "dip",
@@ -305,7 +305,7 @@
                 5,
                 5
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "overhead-press",
@@ -314,7 +314,7 @@
                 5,
                 5
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-deadlift",
@@ -323,7 +323,7 @@
                 5,
                 5
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "chin-up",
@@ -348,7 +348,7 @@
                 5,
                 5
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-bench-press",
@@ -357,7 +357,7 @@
                 5,
                 5
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-bent-over-row",
@@ -366,7 +366,7 @@
                 5,
                 5
               ],
-              "restSeconds": 150
+              "restSeconds": 210
             },
             {
               "exerciseID": "dip",
