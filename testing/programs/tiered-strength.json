@@ -182,7 +182,7 @@
     {
       "name": "Six doubles",
       "weekCount": 6,
-      "note": "Heavier: six sets of two on the first lift, three sets of eight on the second. Start each lift a little above where you finished, and still take 10% off a lift you miss twice in a row.",
+      "note": "Heavier: six sets of two on the first lift, three sets of eight on the second. Start each of those two lifts a little above where you finished, and still take 10% off a lift you miss twice in a row.",
       "days": [
         {
           "id": "six-1",

@@ -13,7 +13,7 @@
         {
           "id": "week-1-easy-1",
           "type": "easy",
-          "note": "Run four minutes, walk one minute, from the very start. The walks are part of the plan. If four minutes of running is too much, run two and walk one.",
+          "note": "Run four minutes, walk one minute, from the first minute. The walks are part of the plan. If four minutes of running is too much, run two and walk one.",
           "steps": [
             {
               "kind": "warmUp",
@@ -99,7 +99,7 @@
         {
           "id": "week-1-long",
           "type": "long",
-          "note": "Walk one minute after every half mile, from the very start, at a pace you could talk at. The walks are what make the distance possible.",
+          "note": "Walk one minute after every half mile, from the first mile, at a pace you could talk at. The walks are what make the distance possible.",
           "steps": [
             {
               "kind": "warmUp",
@@ -217,6 +217,7 @@
         {
           "id": "week-2-long",
           "type": "long",
+          "note": "Walk one minute after every half mile. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -2127,7 +2128,7 @@
         {
           "id": "week-18-race",
           "type": "race",
-          "note": "Walk one minute after every half mile, from the start, as in training, and at water stops. Eat something every 45 minutes.",
+          "note": "Walk 100 m (about a minute) after every half mile, from the start, as in training. Eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -2143,25 +2144,25 @@
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "meters": 100
               }
             },
             {
               "kind": "repeats",
-              "count": 22,
+              "count": 16,
               "run": {
                 "effort": "race",
                 "miles": 0.5
               },
               "recover": {
                 "effort": "walk",
-                "minutes": 1
+                "meters": 100
               }
             },
             {
               "kind": "run",
               "effort": "race",
-              "meters": 352
+              "meters": 580
             }
           ]
         }

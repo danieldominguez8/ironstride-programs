@@ -1,13 +1,13 @@
 {
   "id": "body-part-split",
   "name": "Body-Part Split",
-  "summary": "Five days a week, one part of the body a day: chest, back, shoulders, legs, then arms and abs.",
+  "summary": "Five days a week, a day each for chest, back, shoulders, legs, then arms and abs.",
   "daysPerWeek": 5,
   "phases": [
     {
       "name": "Volume",
       "weekCount": 6,
-      "note": "Each muscle gets its own day, so each day is long and hard: best after a year or so of regular lifting. Add weight when every set reaches the top of its range.",
+      "note": "Each part of the body gets its own day, so each day is long and hard: best after a year or so of regular lifting. Add weight when every set reaches the top of its range.",
       "days": [
         {
           "id": "volume-chest",

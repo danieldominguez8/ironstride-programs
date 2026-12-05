@@ -558,7 +558,7 @@
             {
               "kind": "run",
               "effort": "easy",
-              "minutes": 25
+              "minutes": 20
             },
             {
               "kind": "coolDown",
@@ -639,7 +639,7 @@
             {
               "kind": "run",
               "effort": "easy",
-              "minutes": 30
+              "minutes": 25
             },
             {
               "kind": "coolDown",

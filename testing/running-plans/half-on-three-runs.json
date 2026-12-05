@@ -930,8 +930,13 @@
             },
             {
               "kind": "run",
+              "effort": "steady",
+              "kilometers": 16.0975
+            },
+            {
+              "kind": "run",
               "effort": "race",
-              "kilometers": 21.1
+              "kilometers": 5
             }
           ]
         }
