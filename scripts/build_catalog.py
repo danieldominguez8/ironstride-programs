@@ -33,6 +33,9 @@ from pathlib import Path
 FORMAT_VERSION = 1
 # Swift's Int on a phone.
 LARGEST_INT = 2**63 - 1
+# The longest a lifting phase lasts: the app's editor stops there, and the app refuses a file past it
+# (ProgramPhase.maximumWeekCount in the Ironstride repo).
+MAXIMUM_WEEKS_PER_PHASE = 16
 
 LIFTING_FOLDERS = ("programs", "testing/programs")
 RUNNING_FOLDERS = ("running-plans", "testing/running-plans")
@@ -149,8 +152,8 @@ def check_lifting(program, known_exercises):
             "name": is_string, "weekCount": is_int, "note": is_string,
         })
         not_blank(phase, where, "name")
-        if phase["weekCount"] < 1:
-            raise FileProblem(f'{where}: "weekCount" must be 1 or more')
+        if not 1 <= phase["weekCount"] <= MAXIMUM_WEEKS_PER_PHASE:
+            raise FileProblem(f'{where}: "weekCount" is {phase["weekCount"]}; a phase lasts 1 to {MAXIMUM_WEEKS_PER_PHASE} weeks')
         days = list_of(phase, where, "days")
         if len(days) != days_per_week:
             raise FileProblem(f"{where} has {len(days)} days; the program trains {days_per_week} days a week")

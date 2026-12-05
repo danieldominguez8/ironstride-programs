@@ -229,6 +229,17 @@ class TheCheck(RepoTestCase):
         self.write("running-plans/plan.json", plan)
         self.assert_one_problem_naming("running-plans/plan.json", "2 to 6")
 
+    def test_a_phase_lasts_1_to_16_weeks_as_in_the_app(self):
+        # The app's editor stops at 16 weeks a phase, and the app refuses a file past that (ProgramPhase.maximumWeekCount).
+        program = lifting_program()
+        program["phases"][0]["weekCount"] = 16
+        self.write("programs/strength.json", program)
+        self.assertEqual(self.problems(), [])
+
+        program["phases"][0]["weekCount"] = 17
+        self.write("programs/strength.json", program)
+        self.assert_one_problem_naming("programs/strength.json", "16")
+
     def test_an_unknown_exercise_is_a_problem(self):
         program = lifting_program()
         program["phases"][0]["days"][0]["exercises"][0]["exerciseID"] = "zercher-squat"
