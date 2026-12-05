@@ -214,6 +214,7 @@
         {
           "id": "week-3-long",
           "type": "long",
+          "note": "Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -364,7 +365,7 @@
         {
           "id": "week-5-long",
           "type": "long",
-          "note": "Finish the last miles at a steady pace, a little quicker than easy.",
+          "note": "Finish the last miles at a steady pace, a little quicker than easy. Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -445,6 +446,7 @@
         {
           "id": "week-6-long",
           "type": "long",
+          "note": "Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -525,6 +527,7 @@
         {
           "id": "week-7-long",
           "type": "long",
+          "note": "Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -680,6 +683,7 @@
         {
           "id": "week-9-long",
           "type": "long",
+          "note": "Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -760,6 +764,7 @@
         {
           "id": "week-10-long",
           "type": "long",
+          "note": "Take water, and eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -921,7 +926,7 @@
         {
           "id": "week-12-race",
           "type": "race",
-          "note": "Start at the pace you held on your steady miles, and speed up only in the last 5 km.",
+          "note": "Start at the pace you held on your steady miles, and speed up only in the last 5 km. Eat something every 45 minutes.",
           "steps": [
             {
               "kind": "warmUp",
@@ -931,7 +936,7 @@
             {
               "kind": "run",
               "effort": "steady",
-              "kilometers": 16.0975
+              "kilometers": 16.1
             },
             {
               "kind": "run",

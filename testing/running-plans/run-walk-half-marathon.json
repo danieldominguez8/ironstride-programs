@@ -13,7 +13,7 @@
         {
           "id": "week-1-easy-1",
           "type": "easy",
-          "note": "Run four minutes, walk one minute, from the first minute. The walks are part of the plan. If four minutes of running is too much, run two and walk one.",
+          "note": "Run four minutes, walk one minute, from the start. The walks are part of the plan. If four minutes of running is too much, run two and walk one.",
           "steps": [
             {
               "kind": "warmUp",
@@ -70,7 +70,7 @@
         {
           "id": "week-1-long",
           "type": "long",
-          "note": "Walk one minute after every half mile, from the first mile, at a pace you could talk at. The walks are what make the distance possible.",
+          "note": "Walk one minute after every half mile, from the start, at a pace you could talk at. The walks are what make the distance possible.",
           "steps": [
             {
               "kind": "warmUp",
