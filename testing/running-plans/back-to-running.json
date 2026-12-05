@@ -13,7 +13,7 @@
         {
           "id": "week-1-easy-1",
           "type": "easy",
-          "note": "Run slowly enough that you could talk. Your fitness comes back faster than your legs do, so hold back even when it feels easy.",
+          "note": "Run slowly enough that you could talk. Your fitness comes back faster than your legs do, so hold back even when it feels easy. If your shins, knees or feet ache, repeat the week before going on.",
           "steps": [
             {
               "kind": "warmUp",
@@ -528,7 +528,7 @@
         {
           "id": "week-7-easy-2",
           "type": "easy",
-          "note": "After the run, four short fast strides of 100 m, walking back between them.",
+          "note": "After the run, four short fast strides of 100 m, walking back between them. Skip them if your legs are tired.",
           "steps": [
             {
               "kind": "warmUp",

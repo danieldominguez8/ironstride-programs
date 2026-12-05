@@ -7,7 +7,7 @@
     {
       "name": "Learn the lifts",
       "weekCount": 4,
-      "note": "Start light, with weights you could lift for ten. Add 2.5 kg (5 lb) to a lift each time you make all its sets, 5 kg (10 lb) on the deadlift.",
+      "note": "Start light, with weights you could lift for ten. Add 2.5 kg (5 lb) to a lift each time you make all its sets, 5 kg (10 lb) on the deadlift. Each week is A, B, A: squat every day, bench and row twice, press and deadlift once.",
       "days": [
         {
           "id": "learn-a",
@@ -153,7 +153,8 @@
                 5,
                 8
               ],
-              "restSeconds": 120
+              "restSeconds": 120,
+              "note": "If you can't do five, do bench dips instead."
             }
           ]
         },
@@ -195,7 +196,8 @@
                 5,
                 8
               ],
-              "restSeconds": 120
+              "restSeconds": 120,
+              "note": "If you can't do five, do band-assisted pull-ups instead."
             }
           ]
         },
@@ -237,7 +239,8 @@
                 5,
                 8
               ],
-              "restSeconds": 120
+              "restSeconds": 120,
+              "note": "If you can't do five, do bench dips instead."
             }
           ]
         }
@@ -246,7 +249,7 @@
     {
       "name": "Heavier",
       "weekCount": 4,
-      "note": "Three sets of five now that the weights are heavy: rest as long as you need between sets.",
+      "note": "Three sets of five now that the weights are heavy: rest as long as you need between sets. Still take 10% off a lift you miss three sessions in a row.",
       "days": [
         {
           "id": "heavier-a",
@@ -286,7 +289,8 @@
                 5,
                 8
               ],
-              "restSeconds": 120
+              "restSeconds": 120,
+              "note": "If you can't do five, do bench dips instead."
             }
           ]
         },
@@ -328,7 +332,8 @@
                 5,
                 8
               ],
-              "restSeconds": 120
+              "restSeconds": 120,
+              "note": "If you can't do five, do band-assisted pull-ups instead."
             }
           ]
         },
@@ -370,7 +375,8 @@
                 5,
                 8
               ],
-              "restSeconds": 120
+              "restSeconds": 120,
+              "note": "If you can't do five, do bench dips instead."
             }
           ]
         }

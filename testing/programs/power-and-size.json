@@ -509,7 +509,7 @@
     {
       "name": "Strength",
       "weekCount": 4,
-      "note": "Fewer reps on the lighter days too: heavier weights all week.",
+      "note": "One more heavy set on the first two lifts of the heavy days. The lighter days stay light.",
       "days": [
         {
           "id": "strength-upper-heavy",
@@ -517,7 +517,7 @@
           "exercises": [
             {
               "exerciseID": "barbell-bench-press",
-              "sets": 4,
+              "sets": 5,
               "repetitions": [
                 3,
                 5
@@ -526,7 +526,7 @@
             },
             {
               "exerciseID": "barbell-bent-over-row",
-              "sets": 4,
+              "sets": 5,
               "repetitions": [
                 3,
                 5
@@ -579,7 +579,7 @@
           "exercises": [
             {
               "exerciseID": "barbell-back-squat",
-              "sets": 4,
+              "sets": 5,
               "repetitions": [
                 3,
                 5
@@ -632,8 +632,8 @@
               "exerciseID": "incline-dumbbell-bench-press",
               "sets": 4,
               "repetitions": [
-                6,
-                10
+                8,
+                12
               ],
               "restSeconds": 90
             },
@@ -650,8 +650,8 @@
               "exerciseID": "seated-cable-row",
               "sets": 4,
               "repetitions": [
-                6,
-                10
+                8,
+                12
               ],
               "restSeconds": 90
             },
@@ -659,8 +659,8 @@
               "exerciseID": "lat-pulldown",
               "sets": 3,
               "repetitions": [
-                6,
-                10
+                8,
+                12
               ],
               "restSeconds": 90
             },
@@ -703,8 +703,8 @@
               "exerciseID": "barbell-front-squat",
               "sets": 4,
               "repetitions": [
-                6,
-                10
+                8,
+                12
               ],
               "restSeconds": 120
             },
@@ -712,8 +712,8 @@
               "exerciseID": "romanian-deadlift",
               "sets": 3,
               "repetitions": [
-                6,
-                10
+                8,
+                12
               ],
               "restSeconds": 120
             },

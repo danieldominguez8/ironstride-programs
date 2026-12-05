@@ -6,8 +6,8 @@
   "phases": [
     {
       "name": "Five threes",
-      "weekCount": 4,
-      "note": "The first lift of each day is heavy: five sets of three. The second is lighter: three sets of ten. Add weight to a lift each time you make all its sets.",
+      "weekCount": 6,
+      "note": "The first lift of each day is heavy: five sets of three, starting at about 85% of the most you could lift for five. The second is lighter: three sets of ten. Add weight to a lift each time you make all its sets; if you miss them twice in a row, take 10% off and build back up.",
       "days": [
         {
           "id": "five-1",
@@ -20,7 +20,7 @@
                 3,
                 3
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-bench-press",
@@ -63,10 +63,10 @@
                 3,
                 3
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
-              "exerciseID": "barbell-deadlift",
+              "exerciseID": "romanian-deadlift",
               "sets": 3,
               "repetitions": [
                 10,
@@ -105,7 +105,7 @@
                 3,
                 3
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-back-squat",
@@ -147,7 +147,7 @@
                 3,
                 3
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "overhead-press",
@@ -182,8 +182,8 @@
     },
     {
       "name": "Six doubles",
-      "weekCount": 4,
-      "note": "Heavier again: six sets of two on the first lift, three sets of eight on the second. Start each lift a little above where you finished.",
+      "weekCount": 6,
+      "note": "Heavier: six sets of two on the first lift, three sets of eight on the second. Start each lift a little above where you finished, and still take 10% off a lift you miss twice in a row.",
       "days": [
         {
           "id": "six-1",
@@ -196,7 +196,7 @@
                 2,
                 2
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-bench-press",
@@ -239,10 +239,10 @@
                 2,
                 2
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
-              "exerciseID": "barbell-deadlift",
+              "exerciseID": "romanian-deadlift",
               "sets": 3,
               "repetitions": [
                 8,
@@ -281,7 +281,7 @@
                 2,
                 2
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "barbell-back-squat",
@@ -323,7 +323,7 @@
                 2,
                 2
               ],
-              "restSeconds": 180
+              "restSeconds": 240
             },
             {
               "exerciseID": "overhead-press",
@@ -331,182 +331,6 @@
               "repetitions": [
                 8,
                 8
-              ],
-              "restSeconds": 120
-            },
-            {
-              "exerciseID": "single-arm-dumbbell-row",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "dumbbell-lateral-raise",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Ten singles",
-      "weekCount": 4,
-      "note": "Ten single heavy lifts on the first lift, rested well: about 90% of the most you could lift once. Three sets of six on the second.",
-      "days": [
-        {
-          "id": "ten-1",
-          "title": "Squat and Bench",
-          "exercises": [
-            {
-              "exerciseID": "barbell-back-squat",
-              "sets": 10,
-              "repetitions": [
-                1,
-                1
-              ],
-              "restSeconds": 180
-            },
-            {
-              "exerciseID": "barbell-bench-press",
-              "sets": 3,
-              "repetitions": [
-                6,
-                6
-              ],
-              "restSeconds": 120
-            },
-            {
-              "exerciseID": "lat-pulldown",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60,
-              "note": "Light enough to do 15 or more in each set."
-            },
-            {
-              "exerciseID": "face-pull",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60
-            }
-          ]
-        },
-        {
-          "id": "ten-2",
-          "title": "Press and Deadlift",
-          "exercises": [
-            {
-              "exerciseID": "overhead-press",
-              "sets": 10,
-              "repetitions": [
-                1,
-                1
-              ],
-              "restSeconds": 180
-            },
-            {
-              "exerciseID": "barbell-deadlift",
-              "sets": 3,
-              "repetitions": [
-                6,
-                6
-              ],
-              "restSeconds": 120
-            },
-            {
-              "exerciseID": "single-arm-dumbbell-row",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "dumbbell-curl",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60
-            }
-          ]
-        },
-        {
-          "id": "ten-3",
-          "title": "Bench and Squat",
-          "exercises": [
-            {
-              "exerciseID": "barbell-bench-press",
-              "sets": 10,
-              "repetitions": [
-                1,
-                1
-              ],
-              "restSeconds": 180
-            },
-            {
-              "exerciseID": "barbell-back-squat",
-              "sets": 3,
-              "repetitions": [
-                6,
-                6
-              ],
-              "restSeconds": 120
-            },
-            {
-              "exerciseID": "lat-pulldown",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60
-            },
-            {
-              "exerciseID": "cable-triceps-pushdown",
-              "sets": 3,
-              "repetitions": [
-                15,
-                25
-              ],
-              "restSeconds": 60
-            }
-          ]
-        },
-        {
-          "id": "ten-4",
-          "title": "Deadlift and Press",
-          "exercises": [
-            {
-              "exerciseID": "barbell-deadlift",
-              "sets": 10,
-              "repetitions": [
-                1,
-                1
-              ],
-              "restSeconds": 180
-            },
-            {
-              "exerciseID": "overhead-press",
-              "sets": 3,
-              "repetitions": [
-                6,
-                6
               ],
               "restSeconds": 120
             },

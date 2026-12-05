@@ -2,7 +2,7 @@
   "id": "run-walk-marathon",
   "name": "Run-Walk Marathon",
   "summary": "Four runs a week for eighteen weeks, to 42.2 km by running and walking in turn.",
-  "startingPoint": "You can run and walk in turn for 6 miles (10 km).",
+  "startingPoint": "You run and walk in turn three or four times a week, and your longest outing is 6 miles (10 km).",
   "goal": "marathon",
   "level": "first",
   "runsPerWeek": 4,
@@ -13,7 +13,7 @@
         {
           "id": "week-1-easy-1",
           "type": "easy",
-          "note": "Run four minutes, walk one minute, from the very start. The walks are part of the plan.",
+          "note": "Run four minutes, walk one minute, from the very start. The walks are part of the plan. If four minutes of running is too much, run two and walk one.",
           "steps": [
             {
               "kind": "warmUp",

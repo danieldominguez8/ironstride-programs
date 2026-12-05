@@ -2,7 +2,7 @@
   "id": "run-walk-half-marathon",
   "name": "Run-Walk Half Marathon",
   "summary": "Three runs a week for fourteen weeks, to 21.1 km by running and walking in turn.",
-  "startingPoint": "You can run and walk in turn for 30 minutes.",
+  "startingPoint": "You can run and walk in turn for 3 miles (5 km), two or three times a week.",
   "goal": "halfMarathon",
   "level": "first",
   "runsPerWeek": 3,
@@ -13,7 +13,7 @@
         {
           "id": "week-1-easy-1",
           "type": "easy",
-          "note": "Run four minutes, walk one minute, from the very start. The walks are part of the plan.",
+          "note": "Run four minutes, walk one minute, from the very start. The walks are part of the plan. If four minutes of running is too much, run two and walk one.",
           "steps": [
             {
               "kind": "warmUp",
