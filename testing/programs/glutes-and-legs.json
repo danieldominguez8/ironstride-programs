@@ -1,0 +1,728 @@
+{
+  "id": "glutes-and-legs",
+  "name": "Glutes and Legs",
+  "summary": "Four days a week: two lower-body days built around the glutes, two upper-body days.",
+  "daysPerWeek": 4,
+  "phases": [
+    {
+      "name": "Start",
+      "weekCount": 4,
+      "note": "Learn the movements and find weights you can lift with good form. Squeeze your glutes at the top of each rep.",
+      "days": [
+        {
+          "id": "start-glutes-a",
+          "title": "Glutes A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-hip-thrust",
+              "sets": 4,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "romanian-deadlift",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "bulgarian-split-squat",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-kickback",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "resistance-band-lateral-walk",
+              "sets": 3,
+              "repetitions": [
+                12,
+                20
+              ],
+              "restSeconds": 45
+            }
+          ]
+        },
+        {
+          "id": "start-upper-a",
+          "title": "Upper A",
+          "exercises": [
+            {
+              "exerciseID": "dumbbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "lat-pulldown",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "seated-dumbbell-shoulder-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "seated-cable-row",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "plank",
+              "sets": 3,
+              "holdSeconds": [
+                30,
+                60
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "start-glutes-b",
+          "title": "Glutes B",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 4,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "sumo-deadlift",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "dumbbell-step-up",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-pull-through",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "single-leg-glute-bridge",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "start-upper-b",
+          "title": "Upper B",
+          "exercises": [
+            {
+              "exerciseID": "incline-dumbbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "chest-supported-dumbbell-row",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "arnold-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "face-pull",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "hammer-curl",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "cable-triceps-pushdown",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "dead-bug",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Build",
+      "weekCount": 4,
+      "note": "Heavier on the first two lifts of each lower day. Add weight when every set reaches the top of its range.",
+      "days": [
+        {
+          "id": "build-glutes-a",
+          "title": "Glutes A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-hip-thrust",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "romanian-deadlift",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "bulgarian-split-squat",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-kickback",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "resistance-band-lateral-walk",
+              "sets": 3,
+              "repetitions": [
+                12,
+                20
+              ],
+              "restSeconds": 45
+            }
+          ]
+        },
+        {
+          "id": "build-upper-a",
+          "title": "Upper A",
+          "exercises": [
+            {
+              "exerciseID": "dumbbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "lat-pulldown",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "seated-dumbbell-shoulder-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "seated-cable-row",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "plank",
+              "sets": 3,
+              "holdSeconds": [
+                30,
+                60
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "build-glutes-b",
+          "title": "Glutes B",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "sumo-deadlift",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dumbbell-step-up",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-pull-through",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "single-leg-glute-bridge",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "build-upper-b",
+          "title": "Upper B",
+          "exercises": [
+            {
+              "exerciseID": "incline-dumbbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "chest-supported-dumbbell-row",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "arnold-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "face-pull",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "hammer-curl",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "cable-triceps-pushdown",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "dead-bug",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strength",
+      "weekCount": 4,
+      "note": "Heavier again on the hip thrust and squat, with longer rests.",
+      "days": [
+        {
+          "id": "strength-glutes-a",
+          "title": "Glutes A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-hip-thrust",
+              "sets": 4,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "romanian-deadlift",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "bulgarian-split-squat",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-kickback",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "resistance-band-lateral-walk",
+              "sets": 3,
+              "repetitions": [
+                12,
+                20
+              ],
+              "restSeconds": 45
+            }
+          ]
+        },
+        {
+          "id": "strength-upper-a",
+          "title": "Upper A",
+          "exercises": [
+            {
+              "exerciseID": "dumbbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "lat-pulldown",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "seated-dumbbell-shoulder-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "seated-cable-row",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "plank",
+              "sets": 3,
+              "holdSeconds": [
+                30,
+                60
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "strength-glutes-b",
+          "title": "Glutes B",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 4,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "sumo-deadlift",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dumbbell-step-up",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-pull-through",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "single-leg-glute-bridge",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "strength-upper-b",
+          "title": "Upper B",
+          "exercises": [
+            {
+              "exerciseID": "incline-dumbbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "chest-supported-dumbbell-row",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "arnold-press",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "face-pull",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "hammer-curl",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "cable-triceps-pushdown",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "dead-bug",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 45
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

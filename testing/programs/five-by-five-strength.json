@@ -1,0 +1,380 @@
+{
+  "id": "five-by-five-strength",
+  "name": "5×5 Strength",
+  "summary": "Three days a week of five sets of five on the big barbell lifts, adding weight every session.",
+  "daysPerWeek": 3,
+  "phases": [
+    {
+      "name": "Learn the lifts",
+      "weekCount": 4,
+      "note": "Start light, with weights you could lift for ten. Add 2.5 kg (5 lb) to a lift each time you make all its sets, 5 kg (10 lb) on the deadlift.",
+      "days": [
+        {
+          "id": "learn-a",
+          "title": "Workout A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 150
+            }
+          ]
+        },
+        {
+          "id": "learn-b",
+          "title": "Workout B",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "overhead-press",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-deadlift",
+              "sets": 1,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            }
+          ]
+        },
+        {
+          "id": "learn-a-again",
+          "title": "Workout A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Add weight",
+      "weekCount": 4,
+      "note": "Keep adding weight. If you miss your sets on a lift three sessions in a row, take 10% off it and build back up.",
+      "days": [
+        {
+          "id": "add-a",
+          "title": "Workout A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dip",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 120
+            }
+          ]
+        },
+        {
+          "id": "add-b",
+          "title": "Workout B",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "overhead-press",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-deadlift",
+              "sets": 1,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "chin-up",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 120
+            }
+          ]
+        },
+        {
+          "id": "add-a-again",
+          "title": "Workout A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 5,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dip",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Heavier",
+      "weekCount": 4,
+      "note": "Three sets of five now that the weights are heavy: rest as long as you need between sets.",
+      "days": [
+        {
+          "id": "heavier-a",
+          "title": "Workout A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dip",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 120
+            }
+          ]
+        },
+        {
+          "id": "heavier-b",
+          "title": "Workout B",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "overhead-press",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-deadlift",
+              "sets": 1,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "chin-up",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 120
+            }
+          ]
+        },
+        {
+          "id": "heavier-a-again",
+          "title": "Workout A",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 3,
+              "repetitions": [
+                5,
+                5
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "dip",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 120
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
