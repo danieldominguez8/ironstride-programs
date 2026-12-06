@@ -1,0 +1,761 @@
+{
+  "id": "power-and-size",
+  "name": "Power and Size",
+  "summary": "Four days a week: an upper and a lower day for strength, an upper and a lower day for size.",
+  "daysPerWeek": 4,
+  "phases": [
+    {
+      "name": "Base",
+      "weekCount": 4,
+      "note": "Two heavy days and two lighter days with more reps. Add weight when every set reaches the top of its range.",
+      "days": [
+        {
+          "id": "base-upper-heavy",
+          "title": "Upper Heavy",
+          "exercises": [
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 4,
+              "repetitions": [
+                4,
+                6
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 4,
+              "repetitions": [
+                4,
+                6
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "overhead-press",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "pull-up",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "barbell-curl",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "close-grip-bench-press",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90,
+              "supersetGroup": "A"
+            }
+          ]
+        },
+        {
+          "id": "base-lower-heavy",
+          "title": "Lower Heavy",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 4,
+              "repetitions": [
+                4,
+                6
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-deadlift",
+              "sets": 3,
+              "repetitions": [
+                4,
+                6
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "leg-press",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "lying-leg-curl",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "standing-calf-raise",
+              "sets": 4,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "base-upper-size",
+          "title": "Upper Size",
+          "exercises": [
+            {
+              "exerciseID": "incline-dumbbell-bench-press",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-fly",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-cable-row",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "lat-pulldown",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "incline-dumbbell-curl",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "cable-triceps-pushdown",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            }
+          ]
+        },
+        {
+          "id": "base-lower-size",
+          "title": "Lower Size",
+          "exercises": [
+            {
+              "exerciseID": "barbell-front-squat",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "romanian-deadlift",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "dumbbell-lunge",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "leg-extension",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-leg-curl",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-dumbbell-calf-raise",
+              "sets": 4,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Build",
+      "weekCount": 4,
+      "note": "Heavier on the first two lifts of each heavy day. Keep the lighter days as they were.",
+      "days": [
+        {
+          "id": "build-upper-heavy",
+          "title": "Upper Heavy",
+          "exercises": [
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 4,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 4,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "overhead-press",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "pull-up",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "barbell-curl",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "close-grip-bench-press",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90,
+              "supersetGroup": "A"
+            }
+          ]
+        },
+        {
+          "id": "build-lower-heavy",
+          "title": "Lower Heavy",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 4,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-deadlift",
+              "sets": 3,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "leg-press",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "lying-leg-curl",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "standing-calf-raise",
+              "sets": 4,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "build-upper-size",
+          "title": "Upper Size",
+          "exercises": [
+            {
+              "exerciseID": "incline-dumbbell-bench-press",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-fly",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-cable-row",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "lat-pulldown",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "incline-dumbbell-curl",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "cable-triceps-pushdown",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            }
+          ]
+        },
+        {
+          "id": "build-lower-size",
+          "title": "Lower Size",
+          "exercises": [
+            {
+              "exerciseID": "barbell-front-squat",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "romanian-deadlift",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "dumbbell-lunge",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "leg-extension",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-leg-curl",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-dumbbell-calf-raise",
+              "sets": 4,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strength",
+      "weekCount": 4,
+      "note": "One more heavy set on the bench, row and squat. The lighter days stay light.",
+      "days": [
+        {
+          "id": "strength-upper-heavy",
+          "title": "Upper Heavy",
+          "exercises": [
+            {
+              "exerciseID": "barbell-bench-press",
+              "sets": 5,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-bent-over-row",
+              "sets": 5,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "overhead-press",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "pull-up",
+              "sets": 3,
+              "repetitions": [
+                5,
+                8
+              ],
+              "restSeconds": 150
+            },
+            {
+              "exerciseID": "barbell-curl",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "close-grip-bench-press",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90,
+              "supersetGroup": "A"
+            }
+          ]
+        },
+        {
+          "id": "strength-lower-heavy",
+          "title": "Lower Heavy",
+          "exercises": [
+            {
+              "exerciseID": "barbell-back-squat",
+              "sets": 5,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "barbell-deadlift",
+              "sets": 3,
+              "repetitions": [
+                3,
+                5
+              ],
+              "restSeconds": 180
+            },
+            {
+              "exerciseID": "leg-press",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "lying-leg-curl",
+              "sets": 3,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "standing-calf-raise",
+              "sets": 4,
+              "repetitions": [
+                6,
+                10
+              ],
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "strength-upper-size",
+          "title": "Upper Size",
+          "exercises": [
+            {
+              "exerciseID": "incline-dumbbell-bench-press",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "cable-fly",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-cable-row",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "lat-pulldown",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "dumbbell-lateral-raise",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "incline-dumbbell-curl",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            },
+            {
+              "exerciseID": "cable-triceps-pushdown",
+              "sets": 3,
+              "repetitions": [
+                10,
+                15
+              ],
+              "restSeconds": 60,
+              "supersetGroup": "A"
+            }
+          ]
+        },
+        {
+          "id": "strength-lower-size",
+          "title": "Lower Size",
+          "exercises": [
+            {
+              "exerciseID": "barbell-front-squat",
+              "sets": 4,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "romanian-deadlift",
+              "sets": 3,
+              "repetitions": [
+                8,
+                12
+              ],
+              "restSeconds": 120
+            },
+            {
+              "exerciseID": "dumbbell-lunge",
+              "sets": 3,
+              "repetitions": [
+                10,
+                12
+              ],
+              "restSeconds": 90
+            },
+            {
+              "exerciseID": "leg-extension",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-leg-curl",
+              "sets": 3,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            },
+            {
+              "exerciseID": "seated-dumbbell-calf-raise",
+              "sets": 4,
+              "repetitions": [
+                12,
+                15
+              ],
+              "restSeconds": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
